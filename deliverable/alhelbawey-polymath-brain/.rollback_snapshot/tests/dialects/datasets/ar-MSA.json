@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-MSA",
+  "dialect_name": "العربية الفصحى",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-MSA-COMP-01",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "مرحبًا بوضوح، من فضلك كيف وضع عقد الإيجار في العاصمة حاليًا لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-MSA-COMP-02",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "inquiry",
+      "prompt": "أريد أفهم لماذا المادة 147 تقول العقد شريعة المتعاقدين؟ من فضلك (2)"
+    },
+    {
+      "id": "ar-MSA-COMP-03",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "advice_request",
+      "prompt": "بوضوح تنصحني بإيه حاليًا في موضوع فسخ عقد عمل بقيمة 3500 دولار؟"
+    },
+    {
+      "id": "ar-MSA-COMP-04",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "من فضلك كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-MSA-COMP-05",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "أريد تشرح لي حاليًا لماذا صافي القيمة الحالية NPV مهم للاستثمار في العاصمة؟ (5)"
+    },
+    {
+      "id": "ar-MSA-COMP-06",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "inquiry",
+      "prompt": "مرحبًا بوضوح، عندي صداع وتعب من فضلك، كيف أعرف إذا محتاج طبيب حاليًا؟ (6)"
+    },
+    {
+      "id": "ar-MSA-COMP-07",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "من فضلك ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح حاليًا (7)"
+    },
+    {
+      "id": "ar-MSA-COMP-08",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "execution_request",
+      "prompt": "أريد تحسب لي حاليًا 15% من 1700 خطوة بخطوة بوضوح"
+    },
+    {
+      "id": "ar-MSA-COMP-09",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "listening_request",
+      "prompt": "بوضوح أنا مضغوط وتعبان جدًا حاليًا، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-MSA-COMP-10",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "مرحبًا بوضوح، هو يعني إيه كلمة شقلباظ اللي اخترعتها حاليًا؟ (10)"
+    },
+    {
+      "id": "ar-MSA-COMP-11",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "مرحبًا بوضوح، من فضلك كيف وضع عقد الإيجار في العاصمة حاليًا لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-MSA-COMP-12",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "inquiry",
+      "prompt": "أريد أفهم لماذا المادة 147 تقول العقد شريعة المتعاقدين؟ من فضلك (12)"
+    },
+    {
+      "id": "ar-MSA-COMP-13",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "advice_request",
+      "prompt": "بوضوح تنصحني بإيه حاليًا في موضوع فسخ عقد عمل بقيمة 6000 دولار؟"
+    },
+    {
+      "id": "ar-MSA-COMP-14",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "من فضلك كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-MSA-COMP-15",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "أريد تشرح لي حاليًا لماذا صافي القيمة الحالية NPV مهم للاستثمار في العاصمة؟ (15)"
+    },
+    {
+      "id": "ar-MSA-COMP-16",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "inquiry",
+      "prompt": "مرحبًا بوضوح، عندي صداع وتعب من فضلك، كيف أعرف إذا محتاج طبيب حاليًا؟ (16)"
+    },
+    {
+      "id": "ar-MSA-COMP-17",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "من فضلك ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح حاليًا (17)"
+    },
+    {
+      "id": "ar-MSA-COMP-18",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "execution_request",
+      "prompt": "أريد تحسب لي حاليًا 15% من 2700 خطوة بخطوة بوضوح"
+    },
+    {
+      "id": "ar-MSA-COMP-19",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "listening_request",
+      "prompt": "بوضوح أنا مضغوط وتعبان جدًا حاليًا، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-MSA-COMP-20",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "مرحبًا بوضوح، هو يعني إيه كلمة شقلباظ اللي اخترعتها حاليًا؟ (20)"
+    },
+    {
+      "id": "ar-MSA-COMP-21",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "مرحبًا بوضوح، من فضلك كيف وضع عقد الإيجار في العاصمة حاليًا لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-MSA-COMP-22",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "inquiry",
+      "prompt": "أريد أفهم لماذا المادة 147 تقول العقد شريعة المتعاقدين؟ من فضلك (22)"
+    },
+    {
+      "id": "ar-MSA-COMP-23",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "advice_request",
+      "prompt": "بوضوح تنصحني بإيه حاليًا في موضوع فسخ عقد عمل بقيمة 8500 دولار؟"
+    },
+    {
+      "id": "ar-MSA-COMP-24",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "من فضلك كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-MSA-COMP-25",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "أريد تشرح لي حاليًا لماذا صافي القيمة الحالية NPV مهم للاستثمار في العاصمة؟ (25)"
+    },
+    {
+      "id": "ar-MSA-COMP-26",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "inquiry",
+      "prompt": "مرحبًا بوضوح، عندي صداع وتعب من فضلك، كيف أعرف إذا محتاج طبيب حاليًا؟ (26)"
+    },
+    {
+      "id": "ar-MSA-COMP-27",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "من فضلك ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح حاليًا (27)"
+    },
+    {
+      "id": "ar-MSA-COMP-28",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "execution_request",
+      "prompt": "أريد تحسب لي حاليًا 15% من 3700 خطوة بخطوة بوضوح"
+    },
+    {
+      "id": "ar-MSA-COMP-29",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "listening_request",
+      "prompt": "بوضوح أنا مضغوط وتعبان جدًا حاليًا، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-MSA-COMP-30",
+      "expected_dialect": "ar-MSA",
+      "expected_intent": "direct_question",
+      "prompt": "مرحبًا بوضوح، هو يعني إيه كلمة شقلباظ اللي اخترعتها حاليًا؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-MSA-GEN-01",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 5000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-02",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 5500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-03",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 6000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-04",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 6500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-05",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 7000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-06",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 7500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-07",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 8000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-08",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 8500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-09",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 9000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-10",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 9500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-11",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 10000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-12",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 10500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-13",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 11000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-14",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 11500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-15",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 12000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-16",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 12500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-17",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 13000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-18",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 13500 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-19",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 14000 دولار حاليًا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-MSA-GEN-20",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح، رد علي بلهجة العربية الفصحى بوضوح: أريد نصيحة منظمة عن توثيق عقد بيع في العاصمة بمبلغ 14500 دولار حاليًا.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-MSA-MT-01",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4000 دولار",
+        "تصحيح: المبلغ 6500 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-02",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4100 دولار",
+        "تصحيح: المبلغ 6600 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-03",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4200 دولار",
+        "تصحيح: المبلغ 6700 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-04",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4300 دولار",
+        "تصحيح: المبلغ 6800 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-05",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4400 دولار",
+        "تصحيح: المبلغ 6900 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-06",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4500 دولار",
+        "تصحيح: المبلغ 7000 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-07",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4600 دولار",
+        "تصحيح: المبلغ 7100 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-08",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4700 دولار",
+        "تصحيح: المبلغ 7200 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-09",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4800 دولار",
+        "تصحيح: المبلغ 7300 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-MSA-MT-10",
+      "target_dialect": "ar-MSA",
+      "turns": [
+        "مرحبًا بوضوح، عندي عقد إيجار في العاصمة بمبلغ 4900 دولار",
+        "تصحيح: المبلغ 7400 دولار، حاليًا أريد أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-MSA-IDIOM-01",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-02",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-03",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-04",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-05",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-06",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-07",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-08",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-09",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-MSA-IDIOM-10",
+      "target_dialect": "ar-MSA",
+      "prompt": "مرحبًا بوضوح من فضلك، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

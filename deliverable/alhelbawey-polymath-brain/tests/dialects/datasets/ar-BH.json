@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-BH",
+  "dialect_name": "البحرينية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-BH-COMP-01",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "شحوالك صج، جذي شلون وضع عقد الإيجار في المنامة الحين لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-BH-COMP-02",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "inquiry",
+      "prompt": "أبي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ جذي (2)"
+    },
+    {
+      "id": "ar-BH-COMP-03",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "advice_request",
+      "prompt": "صج تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 3500 دينار؟"
+    },
+    {
+      "id": "ar-BH-COMP-04",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "جذي شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-BH-COMP-05",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "أبي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في المنامة؟ (5)"
+    },
+    {
+      "id": "ar-BH-COMP-06",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "inquiry",
+      "prompt": "شحوالك صج، عندي صداع وتعب جذي، شلون أعرف إذا محتاج طبيب الحين؟ (6)"
+    },
+    {
+      "id": "ar-BH-COMP-07",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "جذي ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (7)"
+    },
+    {
+      "id": "ar-BH-COMP-08",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "execution_request",
+      "prompt": "أبي تحسب لي الحين 15% من 1700 خطوة بخطوة صج"
+    },
+    {
+      "id": "ar-BH-COMP-09",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "listening_request",
+      "prompt": "صج أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-BH-COMP-10",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "شحوالك صج، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (10)"
+    },
+    {
+      "id": "ar-BH-COMP-11",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "شحوالك صج، جذي شلون وضع عقد الإيجار في المنامة الحين لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-BH-COMP-12",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "inquiry",
+      "prompt": "أبي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ جذي (12)"
+    },
+    {
+      "id": "ar-BH-COMP-13",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "advice_request",
+      "prompt": "صج تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 6000 دينار؟"
+    },
+    {
+      "id": "ar-BH-COMP-14",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "جذي شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-BH-COMP-15",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "أبي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في المنامة؟ (15)"
+    },
+    {
+      "id": "ar-BH-COMP-16",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "inquiry",
+      "prompt": "شحوالك صج، عندي صداع وتعب جذي، شلون أعرف إذا محتاج طبيب الحين؟ (16)"
+    },
+    {
+      "id": "ar-BH-COMP-17",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "جذي ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (17)"
+    },
+    {
+      "id": "ar-BH-COMP-18",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "execution_request",
+      "prompt": "أبي تحسب لي الحين 15% من 2700 خطوة بخطوة صج"
+    },
+    {
+      "id": "ar-BH-COMP-19",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "listening_request",
+      "prompt": "صج أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-BH-COMP-20",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "شحوالك صج، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (20)"
+    },
+    {
+      "id": "ar-BH-COMP-21",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "شحوالك صج، جذي شلون وضع عقد الإيجار في المنامة الحين لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-BH-COMP-22",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "inquiry",
+      "prompt": "أبي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ جذي (22)"
+    },
+    {
+      "id": "ar-BH-COMP-23",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "advice_request",
+      "prompt": "صج تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 8500 دينار؟"
+    },
+    {
+      "id": "ar-BH-COMP-24",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "جذي شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-BH-COMP-25",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "أبي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في المنامة؟ (25)"
+    },
+    {
+      "id": "ar-BH-COMP-26",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "inquiry",
+      "prompt": "شحوالك صج، عندي صداع وتعب جذي، شلون أعرف إذا محتاج طبيب الحين؟ (26)"
+    },
+    {
+      "id": "ar-BH-COMP-27",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "جذي ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (27)"
+    },
+    {
+      "id": "ar-BH-COMP-28",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "execution_request",
+      "prompt": "أبي تحسب لي الحين 15% من 3700 خطوة بخطوة صج"
+    },
+    {
+      "id": "ar-BH-COMP-29",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "listening_request",
+      "prompt": "صج أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-BH-COMP-30",
+      "expected_dialect": "ar-BH",
+      "expected_intent": "direct_question",
+      "prompt": "شحوالك صج، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-BH-GEN-01",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 5000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-02",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 5500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-03",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 6000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-04",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 6500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-05",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 7000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-06",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 7500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-07",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 8000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-08",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 8500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-09",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 9000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-10",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 9500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-11",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 10000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-12",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 10500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-13",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 11000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-14",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 11500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-15",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 12000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-16",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 12500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-17",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 13000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-18",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 13500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-19",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 14000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-BH-GEN-20",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج، رد علي بلهجة البحرينية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في المنامة بمبلغ 14500 دينار الحين.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-BH-MT-01",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4000 دينار",
+        "تصحيح: المبلغ 6500 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-02",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4100 دينار",
+        "تصحيح: المبلغ 6600 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-03",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4200 دينار",
+        "تصحيح: المبلغ 6700 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-04",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4300 دينار",
+        "تصحيح: المبلغ 6800 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-05",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4400 دينار",
+        "تصحيح: المبلغ 6900 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-06",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4500 دينار",
+        "تصحيح: المبلغ 7000 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-07",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4600 دينار",
+        "تصحيح: المبلغ 7100 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-08",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4700 دينار",
+        "تصحيح: المبلغ 7200 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-09",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4800 دينار",
+        "تصحيح: المبلغ 7300 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-BH-MT-10",
+      "target_dialect": "ar-BH",
+      "turns": [
+        "شحوالك صج، عندي عقد إيجار في المنامة بمبلغ 4900 دينار",
+        "تصحيح: المبلغ 7400 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-BH-IDIOM-01",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-02",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-03",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-04",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-05",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-06",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-07",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-08",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-09",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-BH-IDIOM-10",
+      "target_dialect": "ar-BH",
+      "prompt": "شحوالك صج جذي، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

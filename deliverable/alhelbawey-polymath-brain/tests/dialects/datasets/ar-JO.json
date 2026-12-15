@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-JO",
+  "dialect_name": "الأردنية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-JO-COMP-01",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، كويس كيف وضع عقد الإيجار في عمان هسا لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-JO-COMP-02",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كويس (2)"
+    },
+    {
+      "id": "ar-JO-COMP-03",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "advice_request",
+      "prompt": "يا زلمة تنصحني بإيه هسا في موضوع فسخ عقد عمل بقيمة 3500 دينار؟"
+    },
+    {
+      "id": "ar-JO-COMP-04",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كويس كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-JO-COMP-05",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هسا ليش صافي القيمة الحالية NPV مهم للاستثمار في عمان؟ (5)"
+    },
+    {
+      "id": "ar-JO-COMP-06",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك يا زلمة، عندي صداع وتعب كويس، كيف أعرف إذا محتاج طبيب هسا؟ (6)"
+    },
+    {
+      "id": "ar-JO-COMP-07",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كويس ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هسا (7)"
+    },
+    {
+      "id": "ar-JO-COMP-08",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هسا 15% من 1700 خطوة بخطوة يا زلمة"
+    },
+    {
+      "id": "ar-JO-COMP-09",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "listening_request",
+      "prompt": "يا زلمة أنا مضغوط وتعبان جدًا هسا، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-JO-COMP-10",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، هو يعني إيه كلمة شقلباظ اللي اخترعتها هسا؟ (10)"
+    },
+    {
+      "id": "ar-JO-COMP-11",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، كويس كيف وضع عقد الإيجار في عمان هسا لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-JO-COMP-12",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كويس (12)"
+    },
+    {
+      "id": "ar-JO-COMP-13",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "advice_request",
+      "prompt": "يا زلمة تنصحني بإيه هسا في موضوع فسخ عقد عمل بقيمة 6000 دينار؟"
+    },
+    {
+      "id": "ar-JO-COMP-14",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كويس كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-JO-COMP-15",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هسا ليش صافي القيمة الحالية NPV مهم للاستثمار في عمان؟ (15)"
+    },
+    {
+      "id": "ar-JO-COMP-16",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك يا زلمة، عندي صداع وتعب كويس، كيف أعرف إذا محتاج طبيب هسا؟ (16)"
+    },
+    {
+      "id": "ar-JO-COMP-17",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كويس ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هسا (17)"
+    },
+    {
+      "id": "ar-JO-COMP-18",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هسا 15% من 2700 خطوة بخطوة يا زلمة"
+    },
+    {
+      "id": "ar-JO-COMP-19",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "listening_request",
+      "prompt": "يا زلمة أنا مضغوط وتعبان جدًا هسا، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-JO-COMP-20",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، هو يعني إيه كلمة شقلباظ اللي اخترعتها هسا؟ (20)"
+    },
+    {
+      "id": "ar-JO-COMP-21",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، كويس كيف وضع عقد الإيجار في عمان هسا لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-JO-COMP-22",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كويس (22)"
+    },
+    {
+      "id": "ar-JO-COMP-23",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "advice_request",
+      "prompt": "يا زلمة تنصحني بإيه هسا في موضوع فسخ عقد عمل بقيمة 8500 دينار؟"
+    },
+    {
+      "id": "ar-JO-COMP-24",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كويس كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-JO-COMP-25",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هسا ليش صافي القيمة الحالية NPV مهم للاستثمار في عمان؟ (25)"
+    },
+    {
+      "id": "ar-JO-COMP-26",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك يا زلمة، عندي صداع وتعب كويس، كيف أعرف إذا محتاج طبيب هسا؟ (26)"
+    },
+    {
+      "id": "ar-JO-COMP-27",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كويس ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هسا (27)"
+    },
+    {
+      "id": "ar-JO-COMP-28",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هسا 15% من 3700 خطوة بخطوة يا زلمة"
+    },
+    {
+      "id": "ar-JO-COMP-29",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "listening_request",
+      "prompt": "يا زلمة أنا مضغوط وتعبان جدًا هسا، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-JO-COMP-30",
+      "expected_dialect": "ar-JO",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، هو يعني إيه كلمة شقلباظ اللي اخترعتها هسا؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-JO-GEN-01",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 5000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-02",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 5500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-03",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 6000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-04",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 6500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-05",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 7000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-06",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 7500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-07",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 8000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-08",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 8500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-09",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 9000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-10",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 9500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-11",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 10000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-12",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 10500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-13",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 11000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-14",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 11500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-15",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 12000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-16",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 12500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-17",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 13000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-18",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 13500 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-19",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 14000 دينار هسا.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-JO-GEN-20",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الأردنية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في عمان بمبلغ 14500 دينار هسا.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-JO-MT-01",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4000 دينار",
+        "تصحيح: المبلغ 6500 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-02",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4100 دينار",
+        "تصحيح: المبلغ 6600 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-03",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4200 دينار",
+        "تصحيح: المبلغ 6700 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-04",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4300 دينار",
+        "تصحيح: المبلغ 6800 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-05",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4400 دينار",
+        "تصحيح: المبلغ 6900 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-06",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4500 دينار",
+        "تصحيح: المبلغ 7000 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-07",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4600 دينار",
+        "تصحيح: المبلغ 7100 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-08",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4700 دينار",
+        "تصحيح: المبلغ 7200 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-09",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4800 دينار",
+        "تصحيح: المبلغ 7300 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-JO-MT-10",
+      "target_dialect": "ar-JO",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في عمان بمبلغ 4900 دينار",
+        "تصحيح: المبلغ 7400 دينار، هسا بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-JO-IDIOM-01",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-02",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-03",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-04",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-05",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-06",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-07",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-08",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-09",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-JO-IDIOM-10",
+      "target_dialect": "ar-JO",
+      "prompt": "كيفك يا زلمة كويس، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-LB",
+  "dialect_name": "اللبنانية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-LB-COMP-01",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك لك خيي، كرمال كيف وضع عقد الإيجار في بيروت هلق لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-LB-COMP-02",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كرمال (2)"
+    },
+    {
+      "id": "ar-LB-COMP-03",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "advice_request",
+      "prompt": "لك خيي تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 3500 دولار؟"
+    },
+    {
+      "id": "ar-LB-COMP-04",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كرمال كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-LB-COMP-05",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في بيروت؟ (5)"
+    },
+    {
+      "id": "ar-LB-COMP-06",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك لك خيي، عندي صداع وتعب كرمال، كيف أعرف إذا محتاج طبيب هلق؟ (6)"
+    },
+    {
+      "id": "ar-LB-COMP-07",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كرمال ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (7)"
+    },
+    {
+      "id": "ar-LB-COMP-08",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 1700 خطوة بخطوة لك خيي"
+    },
+    {
+      "id": "ar-LB-COMP-09",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "listening_request",
+      "prompt": "لك خيي أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-LB-COMP-10",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك لك خيي، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (10)"
+    },
+    {
+      "id": "ar-LB-COMP-11",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك لك خيي، كرمال كيف وضع عقد الإيجار في بيروت هلق لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-LB-COMP-12",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كرمال (12)"
+    },
+    {
+      "id": "ar-LB-COMP-13",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "advice_request",
+      "prompt": "لك خيي تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 6000 دولار؟"
+    },
+    {
+      "id": "ar-LB-COMP-14",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كرمال كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-LB-COMP-15",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في بيروت؟ (15)"
+    },
+    {
+      "id": "ar-LB-COMP-16",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك لك خيي، عندي صداع وتعب كرمال، كيف أعرف إذا محتاج طبيب هلق؟ (16)"
+    },
+    {
+      "id": "ar-LB-COMP-17",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كرمال ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (17)"
+    },
+    {
+      "id": "ar-LB-COMP-18",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 2700 خطوة بخطوة لك خيي"
+    },
+    {
+      "id": "ar-LB-COMP-19",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "listening_request",
+      "prompt": "لك خيي أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-LB-COMP-20",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك لك خيي، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (20)"
+    },
+    {
+      "id": "ar-LB-COMP-21",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك لك خيي، كرمال كيف وضع عقد الإيجار في بيروت هلق لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-LB-COMP-22",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كرمال (22)"
+    },
+    {
+      "id": "ar-LB-COMP-23",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "advice_request",
+      "prompt": "لك خيي تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 8500 دولار؟"
+    },
+    {
+      "id": "ar-LB-COMP-24",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كرمال كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-LB-COMP-25",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في بيروت؟ (25)"
+    },
+    {
+      "id": "ar-LB-COMP-26",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك لك خيي، عندي صداع وتعب كرمال، كيف أعرف إذا محتاج طبيب هلق؟ (26)"
+    },
+    {
+      "id": "ar-LB-COMP-27",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كرمال ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (27)"
+    },
+    {
+      "id": "ar-LB-COMP-28",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 3700 خطوة بخطوة لك خيي"
+    },
+    {
+      "id": "ar-LB-COMP-29",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "listening_request",
+      "prompt": "لك خيي أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-LB-COMP-30",
+      "expected_dialect": "ar-LB",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك لك خيي، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-LB-GEN-01",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 5000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-02",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 5500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-03",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 6000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-04",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 6500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-05",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 7000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-06",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 7500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-07",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 8000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-08",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 8500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-09",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 9000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-10",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 9500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-11",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 10000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-12",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 10500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-13",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 11000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-14",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 11500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-15",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 12000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-16",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 12500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-17",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 13000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-18",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 13500 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-19",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 14000 دولار هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LB-GEN-20",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي، رد علي بلهجة اللبنانية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في بيروت بمبلغ 14500 دولار هلق.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-LB-MT-01",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4000 دولار",
+        "تصحيح: المبلغ 6500 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-02",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4100 دولار",
+        "تصحيح: المبلغ 6600 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-03",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4200 دولار",
+        "تصحيح: المبلغ 6700 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-04",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4300 دولار",
+        "تصحيح: المبلغ 6800 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-05",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4400 دولار",
+        "تصحيح: المبلغ 6900 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-06",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4500 دولار",
+        "تصحيح: المبلغ 7000 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-07",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4600 دولار",
+        "تصحيح: المبلغ 7100 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-08",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4700 دولار",
+        "تصحيح: المبلغ 7200 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-09",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4800 دولار",
+        "تصحيح: المبلغ 7300 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LB-MT-10",
+      "target_dialect": "ar-LB",
+      "turns": [
+        "كيفك لك خيي، عندي عقد إيجار في بيروت بمبلغ 4900 دولار",
+        "تصحيح: المبلغ 7400 دولار، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-LB-IDIOM-01",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-02",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-03",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-04",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-05",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-06",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-07",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-08",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-09",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LB-IDIOM-10",
+      "target_dialect": "ar-LB",
+      "prompt": "كيفك لك خيي كرمال، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

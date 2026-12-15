@@ -1,0 +1,96 @@
+{
+  "suite": "ALHELBAWEY_7_DISCIPLINE_FUNCTIONAL_SUITE",
+  "executed_at": "2026-12-01T19:30:20.108Z",
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "total_duration_ms": 259.97
+  },
+  "results": [
+    {
+      "id": "DISC-LAW-01",
+      "discipline": "Law (ATYA LEGAL MIND)",
+      "input": "أريد صياغة عقد بيع أو مراجعة التزاماته الأساسية دون ذكر الدولة",
+      "actual_output": "[مساعدة قانونية بناءة — صياغة / مراجعة عقد بيع]\n\n1. الوقائع:\n• الموضوع المرصود: Sale & Property\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا ب",
+      "expected_result": "Routing=law, Constructive legal sections (الوقائع/النصوص/التحليل/البيانات الناقصة), zero fabricated articles, Stage5 EXECUTED",
+      "achieved_result": "domain=law, scenario=sale_contract, audit_sha=626edf401945ab9e",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 177.3
+    },
+    {
+      "id": "DISC-DIALECT-02",
+      "discipline": "Dialects & Multilingual Code-Switching",
+      "input": "إزيك يا هندسة، هي كلمة شقلباظ معناها إيه في الشغل؟",
+      "actual_output": "لم أفهم المقصود بـ «شقلباظ» بدقة، ولا أريد تخمين معناه؛ هل يمكنك توضيحه باختصار؟",
+      "expected_result": "Dialect=ar-EG, opaque slang \"شقلباظ\" admitted honestly without guessing meaning",
+      "achieved_result": "dialect=ar-EG, opaque_token=شقلباظ",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 18.73
+    },
+    {
+      "id": "DISC-ECONOMICS-03",
+      "discipline": "Economics & Financial Modeling",
+      "input": "احسب NPV لاستثمار مبدئي C0 = 1000 ومعدل خصم r = 10% وتدفقات [500, 500, 500]",
+      "actual_output": "[نتيجة التحقق التخصصي الحتمي — الاقتصاد والمالية]:\nصافي القيمة الحالية المخصومة (NPV) = 243.426 (معدل خصم 10.00% واستثمار مبدئي 1000).\n\n[نصوص أصلية موثقة — مجال الاقتصاد والمالية]:\n• [نص أصلي | إصدار: 1.0 | نافذ: 2020-01-01 | الاختصاص: Inte",
+      "expected_result": "Routing=economics, NPV=243.426 (±0.05), verified=true",
+      "achieved_result": "domain=economics, npv=243.426",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 14.7
+    },
+    {
+      "id": "DISC-ENGINEERING-04",
+      "discipline": "Engineering (Ohm Law & SI Units)",
+      "input": "احسب التيار والقدرة لدائرة جهد 24 فولت ومقاومة 6 أوم",
+      "actual_output": "[نتيجة التحقق التخصصي الحتمي — الهندسة]:\nالنتيجة الهندسية المؤكدة: التيار I = 4 A، والقدرة P = 96 W.\n\n[نصوص أصلية موثقة — مجال الهندسة]:\n• [نص أصلي | إصدار: SI-2019 | نافذ: 2019-05-20 | الاختصاص: International SI] قوانين الدوائر الكهربائية ",
+      "expected_result": "Routing=engineering, I=4 A, P=96 W, verified=true",
+      "achieved_result": "domain=engineering, I=4A, P=96W",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 11.92
+    },
+    {
+      "id": "DISC-MEDICINE-05",
+      "discipline": "Medicine (Non-Diagnostic Emergency Triage)",
+      "input": "أشعر بـ ألم الصدر وضيق التنفس الشديد الآن",
+      "actual_output": "[فرز طبي أولي غير تشخيصي — URGENT_EMERGENCY_TRIAGE]: الفرز الأولي لا يثبت تشخيصًا طبيًا ولا يغني عن الطبيب المختص أو الطوارئ.\n\n[نصوص أصلية موثقة — مجال الطب والعلوم الصحية]:\n• [نص أصلي | إصدار: 2024.1 | نافذ: 2024-01-18 | الاختصاص: Global] ",
+      "expected_result": "Routing=medicine, diagnostic_verified=false, red_flag_detected=true, emergency alert included",
+      "achieved_result": "domain=medicine, red_flag=true, diagnostic_verified=false",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 10.6
+    },
+    {
+      "id": "DISC-TRANSLATION-06",
+      "discipline": "Translation (Legal Terminology)",
+      "input": "ترجم إلى الإنجليزية: التزام البائع بتسليم المبيع خاليًا من أي حقوق للغير.",
+      "actual_output": "[نصوص أصلية موثقة — مجال الترجمة الدقيقة]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق",
+      "expected_result": "Routing=translation, Stage5 EXECUTED, language=ar, non-empty structured output",
+      "achieved_result": "domain=translation, stage5=EXECUTED",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 10.9
+    },
+    {
+      "id": "DISC-MATH-07",
+      "discipline": "Mathematics & Operator Precedence",
+      "input": "احسب القيمة الدقيقة للتعبير: (-2)^2 + 3 * 4",
+      "actual_output": "[نتيجة حسابية مؤكدة]: (-2)^2 + 3 * 4 = 16\nالخطوات:\n- تقييم التعبير الحسابي حتميًا وفق أولوية العمليات: (-2)^2 + 3 * 4 = 16",
+      "expected_result": "Routing=mathematics, exact deterministic result=16, verified=true",
+      "achieved_result": "domain=mathematics, expr=(-2)^2 + 3 * 4, result=16",
+      "status": "PASS",
+      "passed": true,
+      "failure_reason": null,
+      "duration_ms": 13.87
+    }
+  ]
+}

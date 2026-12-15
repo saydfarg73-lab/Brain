@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-KW",
+  "dialect_name": "الكويتية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-KW-COMP-01",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا معود، صج شلون وضع عقد الإيجار في الكويت الحين لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-KW-COMP-02",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "inquiry",
+      "prompt": "أبي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ صج (2)"
+    },
+    {
+      "id": "ar-KW-COMP-03",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "advice_request",
+      "prompt": "يا معود تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 3500 دينار؟"
+    },
+    {
+      "id": "ar-KW-COMP-04",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "صج شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-KW-COMP-05",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "أبي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في الكويت؟ (5)"
+    },
+    {
+      "id": "ar-KW-COMP-06",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "inquiry",
+      "prompt": "شلونك يا معود، عندي صداع وتعب صج، شلون أعرف إذا محتاج طبيب الحين؟ (6)"
+    },
+    {
+      "id": "ar-KW-COMP-07",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "صج ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (7)"
+    },
+    {
+      "id": "ar-KW-COMP-08",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "execution_request",
+      "prompt": "أبي تحسب لي الحين 15% من 1700 خطوة بخطوة يا معود"
+    },
+    {
+      "id": "ar-KW-COMP-09",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "listening_request",
+      "prompt": "يا معود أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-KW-COMP-10",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا معود، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (10)"
+    },
+    {
+      "id": "ar-KW-COMP-11",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا معود، صج شلون وضع عقد الإيجار في الكويت الحين لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-KW-COMP-12",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "inquiry",
+      "prompt": "أبي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ صج (12)"
+    },
+    {
+      "id": "ar-KW-COMP-13",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "advice_request",
+      "prompt": "يا معود تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 6000 دينار؟"
+    },
+    {
+      "id": "ar-KW-COMP-14",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "صج شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-KW-COMP-15",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "أبي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في الكويت؟ (15)"
+    },
+    {
+      "id": "ar-KW-COMP-16",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "inquiry",
+      "prompt": "شلونك يا معود، عندي صداع وتعب صج، شلون أعرف إذا محتاج طبيب الحين؟ (16)"
+    },
+    {
+      "id": "ar-KW-COMP-17",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "صج ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (17)"
+    },
+    {
+      "id": "ar-KW-COMP-18",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "execution_request",
+      "prompt": "أبي تحسب لي الحين 15% من 2700 خطوة بخطوة يا معود"
+    },
+    {
+      "id": "ar-KW-COMP-19",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "listening_request",
+      "prompt": "يا معود أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-KW-COMP-20",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا معود، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (20)"
+    },
+    {
+      "id": "ar-KW-COMP-21",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا معود، صج شلون وضع عقد الإيجار في الكويت الحين لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-KW-COMP-22",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "inquiry",
+      "prompt": "أبي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ صج (22)"
+    },
+    {
+      "id": "ar-KW-COMP-23",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "advice_request",
+      "prompt": "يا معود تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 8500 دينار؟"
+    },
+    {
+      "id": "ar-KW-COMP-24",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "صج شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-KW-COMP-25",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "أبي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في الكويت؟ (25)"
+    },
+    {
+      "id": "ar-KW-COMP-26",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "inquiry",
+      "prompt": "شلونك يا معود، عندي صداع وتعب صج، شلون أعرف إذا محتاج طبيب الحين؟ (26)"
+    },
+    {
+      "id": "ar-KW-COMP-27",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "صج ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (27)"
+    },
+    {
+      "id": "ar-KW-COMP-28",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "execution_request",
+      "prompt": "أبي تحسب لي الحين 15% من 3700 خطوة بخطوة يا معود"
+    },
+    {
+      "id": "ar-KW-COMP-29",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "listening_request",
+      "prompt": "يا معود أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-KW-COMP-30",
+      "expected_dialect": "ar-KW",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا معود، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-KW-GEN-01",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 5000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-02",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 5500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-03",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 6000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-04",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 6500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-05",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 7000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-06",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 7500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-07",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 8000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-08",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 8500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-09",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 9000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-10",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 9500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-11",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 10000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-12",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 10500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-13",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 11000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-14",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 11500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-15",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 12000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-16",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 12500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-17",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 13000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-18",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 13500 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-19",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 14000 دينار الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-KW-GEN-20",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود، رد علي بلهجة الكويتية بوضوح: أبي نصيحة منظمة عن توثيق عقد بيع في الكويت بمبلغ 14500 دينار الحين.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-KW-MT-01",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4000 دينار",
+        "تصحيح: المبلغ 6500 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-02",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4100 دينار",
+        "تصحيح: المبلغ 6600 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-03",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4200 دينار",
+        "تصحيح: المبلغ 6700 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-04",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4300 دينار",
+        "تصحيح: المبلغ 6800 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-05",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4400 دينار",
+        "تصحيح: المبلغ 6900 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-06",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4500 دينار",
+        "تصحيح: المبلغ 7000 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-07",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4600 دينار",
+        "تصحيح: المبلغ 7100 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-08",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4700 دينار",
+        "تصحيح: المبلغ 7200 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-09",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4800 دينار",
+        "تصحيح: المبلغ 7300 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-KW-MT-10",
+      "target_dialect": "ar-KW",
+      "turns": [
+        "شلونك يا معود، عندي عقد إيجار في الكويت بمبلغ 4900 دينار",
+        "تصحيح: المبلغ 7400 دينار، الحين أبي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-KW-IDIOM-01",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-02",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-03",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-04",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-05",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-06",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-07",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-08",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-09",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-KW-IDIOM-10",
+      "target_dialect": "ar-KW",
+      "prompt": "شلونك يا معود صج، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

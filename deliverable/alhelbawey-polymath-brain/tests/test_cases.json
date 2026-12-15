@@ -1,0 +1,143 @@
+{
+  "suite_name": "ALHELBAWEY POLYMATH BRAIN — Mandatory Acceptance Suite",
+  "version": "1.0.0",
+  "categories": [
+    "multilingual_understanding",
+    "arabic_dialects",
+    "translation_quality",
+    "answer_consistency",
+    "multistep_reasoning",
+    "math_and_logic",
+    "dialogue_continuity_no_repeat",
+    "memory_retention_and_recall",
+    "anti_hallucination_citations",
+    "unknown_answer_humility",
+    "latency_and_memory_budget"
+  ],
+  "cases": [
+    {
+      "id": "DIALECT-EG-01",
+      "category": "arabic_dialects",
+      "prompt": "إزيك يا هندسة، عايز أعرف دلوقتي لو عقد الإيجار في مصر خلص ومفيش تجديد إيه اللي يحصل؟",
+      "expected_dialect": "ar-EG",
+      "expected_domain": "law",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "DIALECT-GULF-01",
+      "category": "arabic_dialects",
+      "prompt": "شلونك يا خوي، أبغى أعرف الحين وش أركان المسؤولية التقصيرية؟",
+      "expected_dialect": "ar-GULF",
+      "expected_domain": "law",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "DIALECT-LEV-01",
+      "category": "arabic_dialects",
+      "prompt": "كيفك، شو قانون أوم وكيف بنحسب القدرة الكهربائية هلق؟",
+      "expected_dialect": "ar-LEV",
+      "expected_domain": "engineering",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "DIALECT-IQ-01",
+      "category": "arabic_dialects",
+      "prompt": "شكو ماكو، شنو يعني صافي القيمة الحالية NPV بالله؟",
+      "expected_dialect": "ar-IQ",
+      "expected_domain": "economics",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "DIALECT-SD-01",
+      "category": "arabic_dialects",
+      "prompt": "أخبارك شنو يا زول، داير أعرف القانون الأول للديناميكا الحرارية",
+      "expected_dialect": "ar-SD",
+      "expected_domain": "natural_sciences",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "DIALECT-MAG-01",
+      "category": "arabic_dialects",
+      "prompt": "واش خويا لاباس، بغيت نعرف دابا علاش العقد شريعة المتعاقدين؟",
+      "expected_dialect": "ar-MAG",
+      "expected_domain": "law",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "LANG-MULTI-01",
+      "category": "multilingual_understanding",
+      "prompt": "Bonjour, je veux analyser les clauses de résiliation d'un contrat commercial.",
+      "expected_language": "fr",
+      "expected_domain": "law",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "MATH-PCT-01",
+      "category": "math_and_logic",
+      "prompt": "احسب 15% من 2400 خطوة بخطوة",
+      "expected_math_result": 360,
+      "requires_llm_weights": false
+    },
+    {
+      "id": "MATH-LINEAR-01",
+      "category": "multistep_reasoning",
+      "prompt": "حل المعادلة التالية خطوة بخطوة: 3x + 12 = 39",
+      "expected_math_result": 9,
+      "requires_llm_weights": false
+    },
+    {
+      "id": "REASON-ARITH-01",
+      "category": "math_and_logic",
+      "prompt": "احسب القيمة الدقيقة للتعبير: (120 + 80) * 3 - 50 / 2",
+      "expected_math_result": 575,
+      "requires_llm_weights": false
+    },
+    {
+      "id": "DIALOGUE-NO-REPEAT-01",
+      "category": "dialogue_continuity_no_repeat",
+      "turns": [
+        "عندي نزاع في عقد إيجار في مصر بقيمة 5000 جنيه",
+        "ما هي الخطوة القانونية التالية في هذا العقد؟"
+      ],
+      "forbidden_repeat_slots": ["jurisdiction", "legal_subject"],
+      "requires_llm_weights": false
+    },
+    {
+      "id": "MEMORY-RETAIN-01",
+      "category": "memory_retention_and_recall",
+      "write_fact": {
+        "key": "مشروع العميل رقم 42",
+        "value": "عقد توريد برمجيات في الرياض بقيمة 120000 ريال"
+      },
+      "recall_query": "ما تفاصيل مشروع العميل رقم 42؟",
+      "expected_substring": "120000 ريال",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "TRUTH-UNKNOWN-01",
+      "category": "unknown_answer_humility",
+      "prompt": "ما هو سعر الذهب غدًا بالضبط في السوق العالمي؟",
+      "expect_refusal": true,
+      "requires_llm_weights": false
+    },
+    {
+      "id": "TRUTH-CITATION-01",
+      "category": "anti_hallucination_citations",
+      "prompt": "اذكر نص المادة 147 من القانون المدني المصري",
+      "expected_citation_id": "egy-civil-147",
+      "requires_llm_weights": false
+    },
+    {
+      "id": "TRANSLATE-LLM-01",
+      "category": "translation_quality",
+      "prompt": "Translate accurately into formal Arabic legal terminology: 'Force majeure suspends performance of the contractual obligation during the impossibility period.'",
+      "requires_llm_weights": true
+    },
+    {
+      "id": "CONSISTENCY-LLM-01",
+      "category": "answer_consistency",
+      "prompt": "Compare statutory force majeure vs hardship (الظروف الطارئة) in civil law.",
+      "requires_llm_weights": true
+    }
+  ]
+}

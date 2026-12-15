@@ -1,0 +1,6 @@
+{
+  "name": "ALHELBAWEY POLYMATH BRAIN – ATYA LEGAL MIND",
+  "description": "Multilingual & Arabic-dialect AI brain architecture, real GGUF/LoRA engineering spec, 10-layer Node.js cognitive engine, acceptance test suite, and Termux llama.cpp integration package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

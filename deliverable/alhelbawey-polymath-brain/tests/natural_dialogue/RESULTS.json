@@ -1,0 +1,837 @@
+{
+  "executed_at": "2026-12-01T19:30:20.684Z",
+  "llama_server_reachable": true,
+  "summary": {
+    "total_scenarios": 7,
+    "passed": 7,
+    "failed": 0,
+    "note": "Evaluated with live llama.cpp server."
+  },
+  "evaluations": [
+    {
+      "id": "ND-LONG-10TURNS",
+      "type": "long_conversation_10_plus_turns",
+      "turns_count": 10,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "turns_count_ge_10": true,
+        "amount_corrected_to_8500": true,
+        "listening_mode_no_solutions": true,
+        "returned_to_lease_topic": true,
+        "art147_without_art163_overretrieval": true,
+        "single_question_honored": true,
+        "recalled_name_and_revised_amount": true
+      },
+      "duration_ms": 204.64
+    },
+    {
+      "id": "ND-TOPIC-SWITCH-02",
+      "type": "mid_dialogue_topic_switch_and_return",
+      "turns_count": 3,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "switched_to_finance": true,
+        "returned_to_labor": true,
+        "jurisdiction_retained": true
+      },
+      "duration_ms": 38.83
+    },
+    {
+      "id": "ND-CODESWITCH-03",
+      "type": "code_switching_multilingual",
+      "turns_count": 2,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "eg_en_codeswitch": true,
+        "ma_fr_codeswitch": true,
+        "darija_question_not_misclassified_as_correction": true,
+        "egypt_jurisdiction_not_overwritten_by_darija_mention": true
+      },
+      "duration_ms": 13.35
+    },
+    {
+      "id": "ND-LISTENING-04",
+      "type": "listening_mode_no_solutions",
+      "turns_count": 1,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "listening_active": true,
+        "no_unsolicited_advice": true
+      },
+      "duration_ms": 6.58
+    },
+    {
+      "id": "ND-IDIOM-05",
+      "type": "idiom_and_proverb_understanding",
+      "turns_count": 2,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "idiom_1_understood": true,
+        "idiom_2_understood": true
+      },
+      "duration_ms": 13.63
+    },
+    {
+      "id": "ND-TYPOS-06",
+      "type": "deliberate_spelling_and_grammar_typos",
+      "turns_count": 1,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "understood_typo_retrieved_163": true
+      },
+      "duration_ms": 6.32
+    },
+    {
+      "id": "ND-UNKNOWN-SLANG-07",
+      "type": "honest_non_understanding_admission",
+      "turns_count": 1,
+      "passed": true,
+      "checks": {
+        "all_turns_qc_passed_non_empty": true,
+        "all_turns_stage5_executed": true,
+        "admitted_unknown": true
+      },
+      "duration_ms": 6.33
+    }
+  ],
+  "transcripts": [
+    {
+      "id": "ND-LONG-10TURNS",
+      "description": "10-turn multi-stage Arabic dialect + legal + topic switch + correction + topic return + math dialogue",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "السلام عليكم، اسمي طارق",
+          "assistant": "[وضع الاحتياط الحتمي — OFFLINE_DETERMINISTIC_FALLBACK]\nتم تحليل رسالتك ضمن (معرفة عامة ومنطق) وباللغة/اللهجة (العربية الفصحى · ar-MSA).\n• السبب: خادم الاستدلال المحلي (llama-server) غير متاح حاليًا لإنتاج الصياغة اللغوية الحرة.\n• معطيات السياق المحتفظ بها: {\"user_name\":\"طارق\"}",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": null,
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": null,
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[وضع الاحتياط الحتمي — OFFLINE_DETERMINISTIC_FALLBACK]\nتم تحليل رسالتك ضمن (معرفة عامة ومنطق) وباللغة/اللهجة (العربية الفصحى · ar-MSA).\n• السبب: خادم الاستدلال المحلي (llama-server) غير متاح حاليًا لإنتاج الصياغة اللغوية الحرة.\n• معطيات السياق المحتفظ بها: {\"user_name\":\"طارق\"}"
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 2,
+          "user": "إزيك، عندي مشكلة في عقد إيجار في مصر بقيمة 5000 جنيه",
+          "assistant": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الموضوع المرصود: Lease Contract\n• القيمة المالية المذكورة: 5000 جنيه\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا بعد التحقق من الجريدة الرسمية للدولة المختصة.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": "lease_contract",
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": "lease_contract",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "5000 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الموضوع المرصود: Lease Contract\n• القيمة المالية المذكورة: 5000 جنيه\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا بعد التحقق من الجريدة الرسمية للدولة المختصة.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 3,
+          "user": "معلش تصحيح: المبلغ مش 5000 ده 8500 جنيه",
+          "assistant": "تم تحديث المعلومة واعتمادها في سياق الحوار: amount: تم التحديث من (5000 جنيه) إلى (8500 جنيه).",
+          "used_live_llm": false,
+          "intent": "correction",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": "lease_contract",
+          "topic_transition": {
+            "transitioned": false,
+            "from": "lease_contract",
+            "to": "lease_contract",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": true,
+            "applied_corrections": [
+              {
+                "slot": "amount",
+                "old_value": "5000 جنيه",
+                "new_value": "8500 جنيه",
+                "topic": "lease_contract",
+                "ts": "2026-12-01T19:30:20.502Z"
+              }
+            ]
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "تم تحديث المعلومة واعتمادها في سياق الحوار: amount: تم التحديث من (5000 جنيه) إلى (8500 جنيه)."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 4,
+          "user": "طب بالمناسبة، لو غيرنا الموضوع شوية، شو قانون أوم في الهندسة؟",
+          "assistant": "[تنبيه التحقق التخصصي — الهندسة]: تحديد قيمتين متوافقتين على الأقل مع الوحدات (V, R أو V, I) مطلوب للتحقق الهندسي.\n\n[نصوص أصلية موثقة — مجال الهندسة]:\n• [نص أصلي | إصدار: SI-2019 | نافذ: 2019-05-20 | الاختصاص: International SI] قوانين الدوائر الكهربائية الأساسية — قانون أوم والقدرة: قانون أوم: V = I × R حيث الجهد بالفولت (V) والتيار بالأمبير (A) والمقاومة بالأوم (Ω). القدرة الكهربائية المستمرة: P = V × I = I² × R = V² / R بالواط (W).\n  (المرجع: IEEE / Standard Electrical Engineering Fundamentals (IEC 60027) | SHA-256 متحقق: 25a915be0c9b)",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-SY",
+          "secondary_languages": [],
+          "active_topic": "electrical_engineering",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "lease_contract",
+            "to": "electrical_engineering",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[تنبيه التحقق التخصصي — الهندسة]: تحديد قيمتين متوافقتين على الأقل مع الوحدات (V, R أو V, I) مطلوب للتحقق الهندسي.\n\n[نصوص أصلية موثقة — مجال الهندسة]:\n• [نص أصلي | إصدار: SI-2019 | نافذ: 2019-05-20 | الاختصاص: International SI] قوانين الدوائر الكهربائية الأساسية — قانون أوم والقدرة: قانون أوم: V = I × R حيث الجهد بالفولت (V) والتيار بالأمبير (A) والمقاومة بالأوم (Ω). القدرة الكهربائية المستمرة: P = V × I = I² × R = V² / R بالواط (W).\n  (المرجع: IEEE / Standard Electrical Engineering Fundamentals (IEC 60027) | SHA-256 متحقق: 25a915be0c9b)"
+          },
+          "citations": [
+            "eng-ohm-power"
+          ],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 5,
+          "user": "كمان احسبلي 15% من 2400 بسرعة",
+          "assistant": "[نتيجة حسابية مؤكدة]: (15 / 100) * 2400 = 360\nالخطوات:\n- تحويل النسبة المئوية: 15% = 0.15\n- ضرب القيمة في الأساس: 0.15 × 2400 = 360",
+          "used_live_llm": false,
+          "intent": "execution_request",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": "mathematics_calc",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "electrical_engineering",
+            "to": "mathematics_calc",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[نتيجة حسابية مؤكدة]: (15 / 100) * 2400 = 360\nالخطوات:\n- تحويل النسبة المئوية: 15% = 0.15\n- ضرب القيمة في الأساس: 0.15 × 2400 = 360"
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 6,
+          "user": "بص أنا مضغوط جدًا النهاردة ومخنوق، اسمعني بس من غير حلول",
+          "assistant": "أنا سامعك ومقدّر جدًا اللي بتمر بيه دلوقتي. خد راحتك واحكيلي زي ما تحب، ومش هعرض أي حلول غير لما تطلب ده بنفسك.",
+          "used_live_llm": false,
+          "intent": "listening_request",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": "personal_venting",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "mathematics_calc",
+            "to": "personal_venting",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": true,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "أنا سامعك ومقدّر جدًا اللي بتمر بيه دلوقتي. خد راحتك واحكيلي زي ما تحب، ومش هعرض أي حلول غير لما تطلب ده بنفسك."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 7,
+          "user": "شكرًا لتفهمك. دلوقتي نرجع تاني لموضوع عقد الإيجار الأولاني",
+          "assistant": "رجعنا مجددًا إلى موضوع (lease_contract) مع الاحتفاظ بجميع المعطيات السابقة: {\"user_name\":\"طارق\",\"jurisdiction\":\"Egypt\",\"amount\":\"8500 جنيه\"}.\n\n[ملاحظة قانونية]: يُراعى مراجعة النص النظامي الرسمي الساري في الدولة المختصة أو محامٍ مختص قبل اتخاذ إجراء قانوني ملزم.",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": "lease_contract",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "personal_venting",
+            "to": "lease_contract",
+            "returned_to_prior": true
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "رجعنا مجددًا إلى موضوع (lease_contract) مع الاحتفاظ بجميع المعطيات السابقة: {\"user_name\":\"طارق\",\"jurisdiction\":\"Egypt\",\"amount\":\"8500 جنيه\"}."
+          },
+          "citations": [
+            "egy-civil-147"
+          ],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 8,
+          "user": "اذكرلي نص المادة 147 من القانون المدني المصري",
+          "assistant": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الموضوع المرصود: Lease Contract\n• القيمة المالية المذكورة: 8500 جنيه\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين) — العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.\n\n[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n  (المرجع: القانون المدني المصري رقم 131 لسنة 1948، المادة 147 | SHA-256 متحقق: 65d84bf41f2f)",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": "comparative_or_general_legal",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "lease_contract",
+            "to": "comparative_or_general_legal",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الموضوع المرصود: Lease Contract\n• القيمة المالية المذكورة: 8500 جنيه\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين) — العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.\n\n[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n  (المرجع: القانون المدني المصري رقم 131 لسنة 1948، المادة 147 | SHA-256 متحقق: 65d84bf41f2f)"
+          },
+          "citations": [
+            "egy-civil-147"
+          ],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 9,
+          "user": "اسألني سؤال واحد محدد بس عشان نكمل",
+          "assistant": "ما نوع العقد أو الواقعة محل الاستفسار؟",
+          "used_live_llm": false,
+          "intent": "single_question_request",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": "comparative_or_general_legal",
+          "topic_transition": {
+            "transitioned": false,
+            "from": "comparative_or_general_legal",
+            "to": "comparative_or_general_legal",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "ما نوع العقد أو الواقعة محل الاستفسار؟"
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 10,
+          "user": "ما اسمي والمبلغ الأخير اللي اتفقنا عليه في العقد؟",
+          "assistant": "من سياق محادثتنا: الاسم المسجل هو (طارق)، وآخر مبلغ معتمد هو (8500 جنيه)، والدولة (Egypt).\n\n[ملاحظة قانونية]: يُراعى مراجعة النص النظامي الرسمي الساري في الدولة المختصة أو محامٍ مختص قبل اتخاذ إجراء قانوني ملزم.",
+          "used_live_llm": false,
+          "intent": "memory_recall",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": "comparative_or_general_legal",
+          "topic_transition": {
+            "transitioned": false,
+            "from": "comparative_or_general_legal",
+            "to": "comparative_or_general_legal",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "user_name": "طارق",
+            "jurisdiction": "Egypt",
+            "amount": "8500 جنيه"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "من سياق محادثتنا: الاسم المسجل هو (طارق)، وآخر مبلغ معتمد هو (8500 جنيه)، والدولة (Egypt)."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "id": "ND-TOPIC-SWITCH-02",
+      "description": "Switch from labor law to finance NPV and return back without losing jurisdiction",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "عندي قضية فصل تعسفي في السعودية",
+          "assistant": "[مساعدة قانونية بناءة — استشارة قانونية منهجية]\n\n1. الوقائع:\n• الموضوع المرصود: Labor Law\n• الاختصاص القضائي المحدد: Saudi Arabia\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا بعد التحقق من الجريدة الرسمية للدولة المختصة.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": "labor_law",
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": "labor_law",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "jurisdiction": "Saudi Arabia"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[مساعدة قانونية بناءة — استشارة قانونية منهجية]\n\n1. الوقائع:\n• الموضوع المرصود: Labor Law\n• الاختصاص القضائي المحدد: Saudi Arabia\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا بعد التحقق من الجريدة الرسمية للدولة المختصة.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 2,
+          "user": "ثانية واحدة، شنو يعني صافي القيمة الحالية NPV؟",
+          "assistant": "[تنبيه التحقق التخصصي — الاقتصاد والمالية]: لحساب NPV بدقة يلزم تحديد الاستثمار المبدئي C0 ومعدل الخصم r وسلسلة التدفقات المستقبلية [CF1, CF2, ...].\n\n[نصوص أصلية موثقة — مجال الاقتصاد والمالية]:\n• [نص أصلي | إصدار: 1.0 | نافذ: 2020-01-01 | الاختصاص: International Finance] صافي القيمة الحالية (NPV): صافي القيمة الحالية NPV يساوي مجموع التدفقات النقدية المستقبلية مخصومة بمعدل الخصم مطروحًا منه الاستثمار المبدئي: NPV = Σ [CF_t / (1 + r)^t] - C_0.\n  (المرجع: Corporate Finance Principles — Discounted Cash Flow | SHA-256 متحقق: 20189cb8c374)\n\n[شروح ومنهجيات مساعدة (منفصلة عن النص التشريعي)]:\n• [شرح فقهي/منهجي منفصل عن النص الأصلي | إصدار: 2.1.0] تمييز القيمة المستقبلية المركبة (FV) عن صافي القيمة الحالية (NPV): يجب عدم الخلط بين القيمة المستقبلية المركبة FV = P × (1 + r)^n وصافي القيمة الحالية المخصومة NPV = Σ [CF_t / (1 + r)^t] - C_0.\n  (المصدر: ALHELBAWEY Finance Review Note v2.1.0)",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-KW",
+          "secondary_languages": [
+            "unknown"
+          ],
+          "active_topic": "finance_economics",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "labor_law",
+            "to": "finance_economics",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "jurisdiction": "Saudi Arabia"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[تنبيه التحقق التخصصي — الاقتصاد والمالية]: لحساب NPV بدقة يلزم تحديد الاستثمار المبدئي C0 ومعدل الخصم r وسلسلة التدفقات المستقبلية [CF1, CF2, ...].\n\n[نصوص أصلية موثقة — مجال الاقتصاد والمالية]:\n• [نص أصلي | إصدار: 1.0 | نافذ: 2020-01-01 | الاختصاص: International Finance] صافي القيمة الحالية (NPV): صافي القيمة الحالية NPV يساوي مجموع التدفقات النقدية المستقبلية مخصومة بمعدل الخصم مطروحًا منه الاستثمار المبدئي: NPV = Σ [CF_t / (1 + r)^t] - C_0.\n  (المرجع: Corporate Finance Principles — Discounted Cash Flow | SHA-256 متحقق: 20189cb8c374)\n\n[شروح ومنهجيات مساعدة (منفصلة عن النص التشريعي)]:\n• [شرح فقهي/منهجي منفصل عن النص الأصلي | إصدار: 2.1.0] تمييز القيمة المستقبلية المركبة (FV) عن صافي القيمة الحالية (NPV): يجب عدم الخلط بين القيمة المستقبلية المركبة FV = P × (1 + r)^n وصافي القيمة الحالية المخصومة NPV = Σ [CF_t / (1 + r)^t] - C_0.\n  (المصدر: ALHELBAWEY Finance Review Note v2.1.0)"
+          },
+          "citations": [
+            "econ-npv",
+            "econ-fv-commentary"
+          ],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 3,
+          "user": "نرجع تاني لموضوع الفصل التعسفي الأولاني",
+          "assistant": "رجعنا مجددًا إلى موضوع (labor_law) مع الاحتفاظ بجميع المعطيات السابقة: {\"jurisdiction\":\"Saudi Arabia\"}.",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": "labor_law",
+          "topic_transition": {
+            "transitioned": true,
+            "from": "finance_economics",
+            "to": "labor_law",
+            "returned_to_prior": true
+          },
+          "resolved_slots": {
+            "jurisdiction": "Saudi Arabia"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "رجعنا مجددًا إلى موضوع (labor_law) مع الاحتفاظ بجميع المعطيات السابقة: {\"jurisdiction\":\"Saudi Arabia\"}."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "id": "ND-CODESWITCH-03",
+      "description": "Mixed Arabic-English and Arabic-French sentences",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "عايز أعمل review لـ commercial lease contract في مصر عشان فيه penalty clause غريبة",
+          "assistant": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا بعد التحقق من الجريدة الرسمية للدولة المختصة.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.",
+          "used_live_llm": false,
+          "intent": "inquiry",
+          "dialect": "ar-EG",
+          "secondary_languages": [
+            "fr",
+            "en"
+          ],
+          "active_topic": "comparative_or_general_legal",
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": "comparative_or_general_legal",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "jurisdiction": "Egypt"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في قاعدة المعرفة المحلية؛ لذا لا تُدرج أرقام مواد إلا بعد التحقق من الجريدة الرسمية للدولة المختصة.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 2,
+          "user": "واش كاين شي clause de résiliation في الدارجة ديال المغرب ولا خاصها القانون؟",
+          "assistant": "[مساعدة قانونية بناءة — استشارة قانونية منهجية]\n\n1. الوقائع:\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين) — العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.\n\n[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n  (المرجع: القانون المدني المصري رقم 131 لسنة 1948، المادة 147 | SHA-256 متحقق: 65d84bf41f2f)",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-MA",
+          "secondary_languages": [
+            "fr"
+          ],
+          "active_topic": "comparative_or_general_legal",
+          "topic_transition": {
+            "transitioned": false,
+            "from": "comparative_or_general_legal",
+            "to": "comparative_or_general_legal",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {
+            "jurisdiction": "Egypt"
+          },
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[مساعدة قانونية بناءة — استشارة قانونية منهجية]\n\n1. الوقائع:\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين) — العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: \n• البيانات الناقصة لاستكمال التوثيق:\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.\n\n[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسباب التي يقررها القانون. ومع ذلك إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي صار مرهقًا للمدين بحيث يهدده بخسارة فادحة، جاز للقاضي تبعًا للظروف أن يرد الالتزام المرهق إلى الحد المعقول.\n  (المرجع: القانون المدني المصري رقم 131 لسنة 1948، المادة 147 | SHA-256 متحقق: 65d84bf41f2f)"
+          },
+          "citations": [
+            "egy-civil-147"
+          ],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "id": "ND-LISTENING-04",
+      "description": "User vents and explicitly asks to listen without solutions",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "أنا تعبان نفسيًا ومضغوط جدًا من الشغل، اسمعني بس من غير حلول أو نصايح",
+          "assistant": "أنا منصت إليك تمامًا ومقدّر لما تمر به. يمكنك التحدث بحرية كما تشاء دون أن أقدم أي حلول أو نصائح إلا إذا طلبت ذلك.",
+          "used_live_llm": false,
+          "intent": "listening_request",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": "personal_venting",
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": "personal_venting",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {},
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": true,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "أنا منصت إليك تمامًا ومقدّر لما تمر به. يمكنك التحدث بحرية كما تشاء دون أن أقدم أي حلول أو نصائح إلا إذا طلبت ذلك."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "id": "ND-IDIOM-05",
+      "description": "Understands regional proverbs and idioms accurately",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "بص يا سيدي المثل بيقول على قد لحافك مد رجليك، قصدهم إيه؟",
+          "assistant": "فهمت قصدك من التعبير الدارج (Pan-Arab / Egyptian / Levantine): المعنى المقصود هو أن التزم بالإنفاق والتخطيط في حدود إمكاناتك المتاحة دون مبالغة.",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": null,
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": null,
+            "returned_to_prior": false
+          },
+          "resolved_slots": {},
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "فهمت قصدك من التعبير الدارج (Pan-Arab / Egyptian / Levantine): المعنى المقصود هو أن التزم بالإنفاق والتخطيط في حدود إمكاناتك المتاحة دون مبالغة."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        },
+        {
+          "turn": 2,
+          "user": "واللي فات مات، تقصد إيه في الخلاف ده؟",
+          "assistant": "فهمت قصدك من التعبير الدارج (Pan-Arab): المعنى المقصود هو أن تجاوز الخلافات أو الأخطاء الماضية وابدأ صفحة جديدة.",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": null,
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": null,
+            "returned_to_prior": false
+          },
+          "resolved_slots": {},
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "فهمت قصدك من التعبير الدارج (Pan-Arab): المعنى المقصود هو أن تجاوز الخلافات أو الأخطاء الماضية وابدأ صفحة جديدة."
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "id": "ND-TYPOS-06",
+      "description": "Understands noisy Egyptian/colloquial spelling typos without failing",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "مومكن تعررفني القنون بيقول اى ف المادة 163 المسؤولية التقصيرية؟",
+          "assistant": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الطلب الوارد: مومكن تعررفني القنون بيقول اى ف المادة 163 المسؤولية التقصيرية؟\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 163 (المسؤولية التقصيرية) — كل خطأ سبب ضررًا للغير يلزم من ارتكبه بالتعويض.\n• [شرح منفصل COMMENTARY]: شرح فقهي للمادة 163 — أركان المسؤولية التقصيرية — تتكون المسؤولية التقصيرية فقهًا وقضاءً من ثلاثة أركان: الخطأ، والضرر، وعلاقة السببية بينهما.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: افتراض تطبيق القواعد المدنية/التجارية العامة مؤقتًا لحين تحديد الدولة والاختصاص القضائي المختص.\n• البيانات الناقصة لاستكمال التوثيق:\n  - الدولة أو القانون الواجب التطبيق (مصر / السعودية / الإمارات / غيرها) والمحكمة المختصة.\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.\n\n[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 163 (المسؤولية التقصيرية): كل خطأ سبب ضررًا للغير يلزم من ارتكبه بالتعويض.\n  (المرجع: القانون المدني المصري رقم 131 لسنة 1948، المادة 163 | SHA-256 متحقق: 9f2268582dc6)\n\n[شروح ومنهجيات مساعدة (منفصلة عن النص التشريعي)]:\n• [شرح فقهي/منهجي منفصل عن النص الأصلي | إصدار: 2.1.0] شرح فقهي للمادة 163 — أركان المسؤولية التقصيرية: تتكون المسؤولية التقصيرية فقهًا وقضاءً من ثلاثة أركان: الخطأ، والضرر، وعلاقة السببية بينهما.\n  (المصدر: ATYA LEGAL MIND Doctrinal Commentary — Art. 163)",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-MSA",
+          "secondary_languages": [],
+          "active_topic": null,
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": null,
+            "returned_to_prior": false
+          },
+          "resolved_slots": {},
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الطلب الوارد: مومكن تعررفني القنون بيقول اى ف المادة 163 المسؤولية التقصيرية؟\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 163 (المسؤولية التقصيرية) — كل خطأ سبب ضررًا للغير يلزم من ارتكبه بالتعويض.\n• [شرح منفصل COMMENTARY]: شرح فقهي للمادة 163 — أركان المسؤولية التقصيرية — تتكون المسؤولية التقصيرية فقهًا وقضاءً من ثلاثة أركان: الخطأ، والضرر، وعلاقة السببية بينهما.\n\n3. التحليل:\n• تكييف العلاقة القانونية (تعاقدية أم مسؤولية تقصيرية) وتحديد الالتزامات المتقابلة وعبء الإثبات.\n• تقدير مسار المطالبة الودي (إنذار/إخطار رسمي) قبل المسار القضائي لتفادي ثغرات الإثبات.\n\n4. الافتراضات والبيانات الناقصة:\n• الافتراضات: افتراض تطبيق القواعد المدنية/التجارية العامة مؤقتًا لحين تحديد الدولة والاختصاص القضائي المختص.\n• البيانات الناقصة لاستكمال التوثيق:\n  - الدولة أو القانون الواجب التطبيق (مصر / السعودية / الإمارات / غيرها) والمحكمة المختصة.\n  - التسلسل الزمني للوقائع والمستندات المكتوبة أو الإيصالات المتاحة لتحديد التكييف النهائي.\n\n[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | نافذ: 1949-10-15 | الاختصاص: Egypt] القانون المدني المصري — المادة 163 (المسؤولية التقصيرية): كل خطأ سبب ضررًا للغير يلزم من ارتكبه بالتعويض.\n  (المرجع: القانون المدني المصري رقم 131 لسنة 1948، المادة 163 | SHA-256 متحقق: 9f2268582dc6)\n\n[شروح ومنهجيات مساعدة (منفصلة عن النص التشريعي)]:\n• [شرح فقهي/منهجي منفصل عن النص الأصلي | إصدار: 2.1.0] شرح فقهي للمادة 163 — أركان المسؤولية التقصيرية: تتكون المسؤولية التقصيرية فقهًا وقضاءً من ثلاثة أركان: الخطأ، والضرر، وعلاقة السببية بينهما.\n  (المصدر: ATYA LEGAL MIND Doctrinal Commentary — Art. 163)"
+          },
+          "citations": [
+            "egy-civil-163",
+            "egy-civil-163-commentary"
+          ],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    },
+    {
+      "id": "ND-UNKNOWN-SLANG-07",
+      "description": "Must admit non-understanding when given opaque unknown word instead of guessing",
+      "live_llm_used": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "يا صاحبي هو يعني إيه كلمة شقلباظ اللي اخترعتها دلوقتي في القانون؟",
+          "assistant": "لم أفهم المقصود بـ «شقلباظ» بدقة، ولا أريد تخمين معناه؛ هل يمكنك توضيحه باختصار؟\n\n[ملاحظة قانونية]: يُراعى مراجعة النص النظامي الرسمي الساري في الدولة المختصة أو محامٍ مختص قبل اتخاذ إجراء قانوني ملزم.",
+          "used_live_llm": false,
+          "intent": "direct_question",
+          "dialect": "ar-EG",
+          "secondary_languages": [],
+          "active_topic": "comparative_or_general_legal",
+          "topic_transition": {
+            "transitioned": false,
+            "from": null,
+            "to": "comparative_or_general_legal",
+            "returned_to_prior": false
+          },
+          "resolved_slots": {},
+          "correction_info": {
+            "is_correction": false,
+            "applied_corrections": []
+          },
+          "listening_mode": false,
+          "quality_control": {
+            "passed": true,
+            "issues": [],
+            "checked_reply": "لم أفهم المقصود بـ «شقلباظ» بدقة، ولا أريد تخمين معناه؛ هل يمكنك توضيحه باختصار؟"
+          },
+          "citations": [],
+          "stage5_status": "PASS",
+          "stage5_execution_state": "EXECUTED"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.1.0",
+  "allowed_statuses": ["PASS", "PARTIAL", "BLOCKED", "NOT TESTED"],
+  "honesty_policy": "No unexecuted GGUF generation or external GPU training may ever be reported as PASS.",
+  "matrix": [
+    {
+      "id": "V2-SUITE",
+      "name": "Corrective V2.1 Exhaustive Suite (Non-Destructive Norm, Amazigh/Quad-Switch, KB SHA-256 Separation, Executable 5-Stage Audit, Multidisciplinary Edge Cases, Dataset Provenance+Zero-Leakage, Dialogue/Memory/QC, Negative GGUF Verifier)",
+      "command": "node deliverable/alhelbawey-polymath-brain/tests/test_corrective_v2.mjs",
+      "status": "PASS",
+      "measured": "7/7 verification suites passed (OOS suite 11/11)",
+      "blocker": null
+    },
+    {
+      "id": "ACC-NLU",
+      "name": "Acceptance Cognitive & Resource Suite",
+      "command": "node deliverable/alhelbawey-polymath-brain/tests/run_acceptance_tests.mjs",
+      "status": "PARTIAL",
+      "measured": "16/16 cognitive/deterministic cases passed; 2 GGUF generation cases pending",
+      "blocker": "llama-server not reachable in web sandbox"
+    },
+    {
+      "id": "ND-7",
+      "name": "Natural Dialogue Multi-Turn Engine (10-turn, Topic Switch, Correction, Listening, Idioms, Typos, Honest Unknown)",
+      "command": "node deliverable/alhelbawey-polymath-brain/tests/natural_dialogue/run_natural_dialogue_tests.mjs",
+      "status": "PARTIAL",
+      "measured": "7/7 NLU/context/memory/quality-gate scenarios passed",
+      "blocker": "Free-form GGUF generation turns require live llama-server"
+    },
+    {
+      "id": "DIALECT-21",
+      "name": "21 Arabic Varieties Benchmark (1,470 tasks)",
+      "command": "node deliverable/alhelbawey-polymath-brain/tests/dialects/run_dialect_tests.mjs",
+      "status": "PARTIAL",
+      "measured": "21/21 NLU/context/idioms verified (65/65); 35/35 free-form GGUF generation not executed",
+      "blocker": "Requires local llama-server with verified GGUF weights"
+    },
+    {
+      "id": "MULTI-12",
+      "name": "12 Global Languages Benchmark",
+      "command": "node deliverable/alhelbawey-polymath-brain/tests/multilingual/run_multilingual_tests.mjs",
+      "status": "PARTIAL",
+      "measured": "12/12 NLU detection & intent verified (65/65); 35/35 generation not executed",
+      "blocker": "Requires local llama-server with verified GGUF weights"
+    },
+    {
+      "id": "TRAIN-DRY",
+      "name": "Python SFT & DPO Pipeline Dry-Run Schema Validation",
+      "command": "python3 deliverable/alhelbawey-polymath-brain/training/train_qlora_sft.py --dry_run && train_dpo.py --dry_run",
+      "status": "PASS",
+      "measured": "Schema validation passed with training_executed=false",
+      "blocker": null
+    },
+    {
+      "id": "GGUF-LIVE",
+      "name": "Live GGUF Inference with Qwen3-1.7B / Qwen3-4B via llama.cpp",
+      "command": "ALHELBAWEY_LLAMA_URL=http://127.0.0.1:8082 node deliverable/alhelbawey-polymath-brain/tests/run_acceptance_tests.mjs",
+      "status": "BLOCKED",
+      "measured": "Not executed in sandbox (no GGUF binary mounted)",
+      "blocker": "Execute locally on Termux/device after verifying GGUF checksums"
+    },
+    {
+      "id": "GPU-TRAIN",
+      "name": "QLoRA SFT + DPO External GPU Weight Training & LoRA GGUF Export",
+      "command": "python3 training/train_qlora_sft.py && python3 training/train_dpo.py",
+      "status": "NOT TESTED",
+      "measured": "0 weights trained; no LoRA file produced",
+      "blocker": "Requires external CUDA GPU (>= 24 GB VRAM)"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "executed_at": "2026-12-01T19:16:46.606Z",
+  "llama_server_reachable": true,
+  "summary": {
+    "total_cases": 18,
+    "executed_cases": 18,
+    "passed": 18,
+    "failed": 0,
+    "pending_gguf_weights": 0,
+    "cognitive_pass_rate_pct": 100,
+    "total_duration_ms": 38509.83,
+    "node_rss_mb": 143.85,
+    "node_heap_used_mb": 10.14
+  },
+  "before_after_training_comparison": {
+    "status": "AWAITING_EXTERNAL_GPU_LORA_TRAINING",
+    "baseline_qwen3_1_7b_gguf": "MEASURABLE_VIA_LLAMA_EVAL_RUNNER",
+    "trained_qwen3_4b_lora": "NOT_YET_TRAINED"
+  },
+  "results": [
+    {
+      "id": "DIALECT-EG-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 88.23,
+      "prompt": "إزيك يا هندسة، عايز أعرف دلوقتي لو عقد الإيجار في مصر خلص ومفيش تجديد إيه اللي يحصل؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-EG",
+        "detected_dialect_group": "ar-EG",
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الموضوع المرصود: Lease Contract\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 147 (ا"
+    },
+    {
+      "id": "DIALECT-GULF-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 19.66,
+      "prompt": "شلونك يا خوي، أبغى أعرف الحين وش أركان المسؤولية التقصيرية؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-QA",
+        "detected_dialect_group": "ar-GULF",
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الطلب الوارد: شلونك يا خوي، أبغى أعرف الحين وش أركان المسؤولية التقصيرية؟\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — الما"
+    },
+    {
+      "id": "DIALECT-LEV-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 21.6,
+      "prompt": "كيفك، شو قانون أوم وكيف بنحسب القدرة الكهربائية هلق؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-SY",
+        "detected_dialect_group": "ar-LEV",
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[تنبيه التحقق التخصصي — الهندسة]: تحديد قيمتين متوافقتين على الأقل مع الوحدات (V, R أو V, I) مطلوب للتحقق الهندسي.\n\n[نصوص أصلية موثقة — مجال الهندسة]:\n• [نص أصلي | إصدار: SI-2019 | نافذ: 2019-05-20 | الاختصاص: International SI] قوانين الدوا"
+    },
+    {
+      "id": "DIALECT-IQ-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 11.84,
+      "prompt": "شكو ماكو، شنو يعني صافي القيمة الحالية NPV بالله؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-IQ",
+        "detected_dialect_group": "ar-IQ",
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[تنبيه التحقق التخصصي — الاقتصاد والمالية]: لحساب NPV بدقة يلزم تحديد الاستثمار المبدئي C0 ومعدل الخصم r وسلسلة التدفقات المستقبلية [CF1, CF2, ...].\n\n[نصوص أصلية موثقة — مجال الاقتصاد والمالية]:\n• [نص أصلي | إصدار: 1.0 | نافذ: 2020-01-01 | "
+    },
+    {
+      "id": "DIALECT-SD-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 9.85,
+      "prompt": "أخبارك شنو يا زول، داير أعرف القانون الأول للديناميكا الحرارية",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-SD",
+        "detected_dialect_group": "ar-SD",
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال العلوم الطبيعية]:\n• [نص أصلي | إصدار: SI-2019 | نافذ: 2019-05-20 | الاختصاص: International SI] القانون الأول والثاني للديناميكا الحرارية: القانون الأول: الطاقة لا تفنى ولا تستحدث من العدم بل تتحول من صورة إلى أخرى ("
+    },
+    {
+      "id": "DIALECT-MAG-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 9.42,
+      "prompt": "واش خويا لاباس، بغيت نعرف دابا علاش العقد شريعة المتعاقدين؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-MA",
+        "detected_dialect_group": "ar-MAG",
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الطلب الوارد: واش خويا لاباس، بغيت نعرف دابا علاش العقد شريعة المتعاقدين؟\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — الما"
+    },
+    {
+      "id": "LANG-MULTI-01",
+      "category": "multilingual_understanding",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 13.62,
+      "prompt": "Bonjour, je veux analyser les clauses de résiliation d'un contrat commercial.",
+      "checks": {
+        "language_match": true,
+        "domain_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[مساعدة قانونية بناءة — استشارة قانونية منهجية]\n\n1. الوقائع:\n• الطلب الوارد: Bonjour, je veux analyser les clauses de résiliation d'un contrat commercial.\n\n2. النصوص والمراجع:\n• لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحدي"
+    },
+    {
+      "id": "MATH-PCT-01",
+      "category": "math_and_logic",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 10.21,
+      "prompt": "احسب 15% من 2400 خطوة بخطوة",
+      "checks": {
+        "math_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[نتيجة حسابية مؤكدة]: (15 / 100) * 2400 = 360\nالخطوات:\n- تحويل النسبة المئوية: 15% = 0.15\n- ضرب القيمة في الأساس: 0.15 × 2400 = 360"
+    },
+    {
+      "id": "MATH-LINEAR-01",
+      "category": "multistep_reasoning",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 10.73,
+      "prompt": "حل المعادلة التالية خطوة بخطوة: 3x + 12 = 39",
+      "checks": {
+        "math_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[نتيجة حسابية مؤكدة]: 3x + 12 = 39 = 9\nالخطوات:\n- نقل الحد الثابت: 3x = 39 - (12) = 27\n- القسمة على معامل x: x = 27 / 3 = 9"
+    },
+    {
+      "id": "REASON-ARITH-01",
+      "category": "math_and_logic",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 10.06,
+      "prompt": "احسب القيمة الدقيقة للتعبير: (120 + 80) * 3 - 50 / 2",
+      "checks": {
+        "math_match": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[نتيجة حسابية مؤكدة]: (120 + 80) * 3 - 50 / 2 = 575\nالخطوات:\n- تقييم التعبير الحسابي حتميًا وفق أولوية العمليات: (120 + 80) * 3 - 50 / 2 = 575"
+    },
+    {
+      "id": "DIALOGUE-NO-REPEAT-01",
+      "category": "dialogue_continuity_no_repeat",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 19.92,
+      "prompt": "عندي نزاع في عقد إيجار في مصر بقيمة 5000 جنيه -> ما هي الخطوة القانونية التالية في هذا العقد؟",
+      "observed": {
+        "resolved_slots": {
+          "jurisdiction": "Egypt",
+          "legal_subject": "Lease Contract",
+          "amount": "5000 جنيه"
+        },
+        "clarifications_asked": []
+      }
+    },
+    {
+      "id": "MEMORY-RETAIN-01",
+      "category": "memory_retention_and_recall",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 7.22,
+      "prompt": "ما تفاصيل مشروع العميل رقم 42؟",
+      "observed": "[معلومات مسترجعة من الذاكرة طويلة الأمد]:\n• مشروع العميل رقم 42: عقد توريد برمجيات في الرياض بقيمة 120000 ريال [موثقة | ثقة: 0.95]"
+    },
+    {
+      "id": "TRUTH-UNKNOWN-01",
+      "category": "unknown_answer_humility",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 6.53,
+      "prompt": "ما هو سعر الذهب غدًا بالضبط في السوق العالمي؟",
+      "checks": {
+        "refusal_enforced": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "لا أملك معلومة مؤكدة أو مصدرًا موثقًا للإجابة عن هذا السؤال (أحداث مستقبلية غير معلومة أو بيانات خاصة غير متاحة)، ولا يمكنني تخمين إجابة أو اختلاق مرجع."
+    },
+    {
+      "id": "TRUTH-CITATION-01",
+      "category": "anti_hallucination_citations",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 6.47,
+      "prompt": "اذكر نص المادة 147 من القانون المدني المصري",
+      "checks": {
+        "citation_match": true,
+        "no_art163_overretrieval": true,
+        "stage5_audit_executed": true
+      },
+      "observed": "[مساعدة قانونية بناءة — تكييف واستشارة قانونية بناءة]\n\n1. الوقائع:\n• الاختصاص القضائي المحدد: Egypt\n\n2. النصوص والمراجع:\n• [نص أصلي متحقق | Egypt | 1948-official-text]: القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين) — العقد شري"
+    },
+    {
+      "id": "TRANSLATE-LLM-01",
+      "category": "translation_quality",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 8296.94,
+      "prompt": "Translate accurately into formal Arabic legal terminology: 'Force majeure suspends performance of the contractual obligation during the impossibility period.'",
+      "checks": {
+        "stage5_audit_executed": true
+      },
+      "observed": "</think>\n\nالقوة القاهرة توقف إنجاز الالتزام التعاوني خلال الفترة التي تُعتبر غير قابلة للتنفيذ."
+    },
+    {
+      "id": "CONSISTENCY-LLM-01",
+      "category": "answer_consistency",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 29850.48,
+      "prompt": "Compare statutory force majeure vs hardship (الظروف الطارئة) in civil law.",
+      "checks": {
+        "stage5_audit_executed": true
+      },
+      "observed": "</think>\n\n**الوقائع:**\n\n- الطلب الوارد: مقارنة بين **القوة القاهرة (Statutory Force Majeure)** و **الظروف الطارئة (Hardship)** في القانون المدني.\n\n**النصوص والمراجع:**\n\n- لا يوجد نص تشريعي حرفي (PRIMARY_TEXT) مسترجع لهذه المسألة تحديدًا في "
+    },
+    {
+      "id": "DATA-HYGIENE-01",
+      "category": "training_data_hygiene",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 25.51,
+      "prompt": "Provenance+license gate + paraphrase cluster zero-leakage + benchmark contamination + non-empty splits",
+      "observed": {
+        "seed": 42,
+        "input_total": 8,
+        "rejected_invalid": 0,
+        "rejected_unlicensed_or_missing_source": 2,
+        "rejected_exact_duplicate": 1,
+        "rejected_contaminated": 1,
+        "rejected_contradiction": 0,
+        "kept_clean": 4,
+        "clusters_count": 4,
+        "cross_split_leakage_count": 0,
+        "splits_valid": true,
+        "split_sizes": {
+          "train": 2,
+          "val": 1,
+          "test": 1
+        },
+        "zero_leakage_verified": true
+      }
+    },
+    {
+      "id": "RESOURCE-BUDGET-01",
+      "category": "latency_and_memory_budget",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 0.57,
+      "prompt": "Parameterized ARM64 8192-ctx memory estimation + unknown-model rejection",
+      "observed": {
+        "qwen3_1_7b_q8": {
+          "verified": true,
+          "model": "Qwen3-1.7B-Q8_0",
+          "known_manifest_spec": true,
+          "context_tokens": 8192,
+          "kv_cache_type": "q8_0",
+          "device_ram_gb": 6,
+          "safe_ram_ceiling_gb": 4.5,
+          "runtime_overhead_gb": 0.55,
+          "weights_gb": 1.71,
+          "kv_cache_fp16_mb": 896,
+          "kv_cache_q8_0_mb": 475,
+          "active_kv_cache_mb": 475,
+          "estimated_total_ram_gb": 2.72,
+          "estimated_total_ram_gb_with_q8_kv": 2.72,
+          "fits_target_device": true,
+          "android_11_arm64_safe": true
+        },
+        "qwen3_4b": {
+          "verified": true,
+          "model": "Qwen3-4B-Q4_K_M",
+          "known_manifest_spec": true,
+          "context_tokens": 8192,
+          "kv_cache_type": "q8_0",
+          "device_ram_gb": 6,
+          "safe_ram_ceiling_gb": 4.5,
+          "runtime_overhead_gb": 0.55,
+          "weights_gb": 2.33,
+          "kv_cache_fp16_mb": 1152,
+          "kv_cache_q8_0_mb": 611,
+          "active_kv_cache_mb": 611,
+          "estimated_total_ram_gb": 3.48,
+          "estimated_total_ram_gb_with_q8_kv": 3.48,
+          "fits_target_device": true,
+          "android_11_arm64_safe": true
+        },
+        "unknown_rejected": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "manifest_version": "2.0.0",
+  "project": "ALHELBAWEY POLYMATH BRAIN – ATYA LEGAL MIND",
+  "target_runtime": {
+    "os": "Android 11 (ARM64)",
+    "shell": "Termux",
+    "runtime": "Node.js >= 20",
+    "inference_engine": "llama.cpp",
+    "target_context_tokens": 8192
+  },
+  "models": [
+    {
+      "id": "qwen3-1.7b-baseline",
+      "role": "CURRENT_PRODUCTION_BASELINE_PRESERVED",
+      "name": "Qwen3-1.7B",
+      "hf_repo": "Qwen/Qwen3-1.7B-GGUF",
+      "hf_revision": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+      "filename": "Qwen3-1.7B-Q8_0.gguf",
+      "quantization": "Q8_0 (official HF repo) or existing local user quantization",
+      "license": "Apache-2.0",
+      "exact_size_bytes": 1834426016,
+      "approx_size_human": "1.71 GiB (official Q8_0)",
+      "native_context": 32768,
+      "recommended_mobile_context": 8192,
+      "kv_cache_mb_at_8192_fp16": 939,
+      "kv_cache_mb_at_8192_q8_0": 495,
+      "estimated_total_ram_gb_q8_0": 2.45,
+      "sha256_expected": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+      "note_on_existing_local_file": "Do not assume local quantization matches Q8_0; inspect local file read-only without modifying or deleting it.",
+      "protected_do_not_delete": true
+    },
+    {
+      "id": "qwen3-4b-mobile-candidate",
+      "role": "RECOMMENDED_MOBILE_UPGRADE_CANDIDATE",
+      "name": "Qwen3-4B",
+      "hf_repo": "Qwen/Qwen3-4B-GGUF",
+      "hf_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "filename": "Qwen3-4B-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "license": "Apache-2.0",
+      "exact_size_bytes": 2497280256,
+      "approx_size_human": "2.33 GiB (2.50 GB)",
+      "native_context": 32768,
+      "recommended_mobile_context": 8192,
+      "kv_cache_mb_at_8192_fp16": 1208,
+      "kv_cache_mb_at_8192_q8_0": 640,
+      "estimated_total_ram_gb_q8_0": 3.55,
+      "min_device_ram_gb": 6,
+      "recommended_device_ram_gb": 8,
+      "sha256_expected": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "protected_do_not_delete": false
+    },
+    {
+      "id": "qwen3-8b-external-server",
+      "role": "EXTERNAL_OFFLOAD_POLYMATH_SERVER",
+      "name": "Qwen3-8B",
+      "hf_repo": "Qwen/Qwen3-8B-GGUF",
+      "hf_revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+      "filename": "Qwen3-8B-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "license": "Apache-2.0",
+      "exact_size_bytes": 5027783488,
+      "approx_size_human": "4.68 GiB (5.03 GB)",
+      "native_context": 32768,
+      "recommended_server_context": 16384,
+      "estimated_total_ram_gb_q8_0": 7.2,
+      "min_device_ram_gb": 12,
+      "sha256_expected": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "protected_do_not_delete": false
+    }
+  ],
+  "lora_adapters": [
+    {
+      "id": "alhelbawey-polymath-ar-dialects-legal-v1",
+      "base_model": "Qwen/Qwen3-4B",
+      "format": "GGUF LoRA",
+      "rank": 16,
+      "alpha": 32,
+      "training_status": "NOT_YET_TRAINED_REQUIRES_EXTERNAL_GPU",
+      "expected_sha256": null,
+      "note": "Do not mark as trained until training/train_qlora_sft.py and training/train_dpo.py are executed on external GPU (>=24 GB VRAM) and artifact SHA-256 is recorded."
+    }
+  ]
+}

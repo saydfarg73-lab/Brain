@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-SD",
+  "dialect_name": "السودانية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-SD-COMP-01",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "أخبارك شنو يا زول، شديد كيفنك وضع عقد الإيجار في الخرطوم هسي لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-SD-COMP-02",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "inquiry",
+      "prompt": "داير أفهم لي شنو المادة 147 تقول العقد شريعة المتعاقدين؟ شديد (2)"
+    },
+    {
+      "id": "ar-SD-COMP-03",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "advice_request",
+      "prompt": "يا زول تنصحني بإيه هسي في موضوع فسخ عقد عمل بقيمة 3500 جنيه؟"
+    },
+    {
+      "id": "ar-SD-COMP-04",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "شديد كيفنك نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-SD-COMP-05",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "داير تشرح لي هسي لي شنو صافي القيمة الحالية NPV مهم للاستثمار في الخرطوم؟ (5)"
+    },
+    {
+      "id": "ar-SD-COMP-06",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "inquiry",
+      "prompt": "أخبارك شنو يا زول، عندي صداع وتعب شديد، كيفنك أعرف إذا محتاج طبيب هسي؟ (6)"
+    },
+    {
+      "id": "ar-SD-COMP-07",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "شديد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هسي (7)"
+    },
+    {
+      "id": "ar-SD-COMP-08",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "execution_request",
+      "prompt": "داير تحسب لي هسي 15% من 1700 خطوة بخطوة يا زول"
+    },
+    {
+      "id": "ar-SD-COMP-09",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "listening_request",
+      "prompt": "يا زول أنا مضغوط وتعبان جدًا هسي، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-SD-COMP-10",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "أخبارك شنو يا زول، هو يعني إيه كلمة شقلباظ اللي اخترعتها هسي؟ (10)"
+    },
+    {
+      "id": "ar-SD-COMP-11",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "أخبارك شنو يا زول، شديد كيفنك وضع عقد الإيجار في الخرطوم هسي لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-SD-COMP-12",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "inquiry",
+      "prompt": "داير أفهم لي شنو المادة 147 تقول العقد شريعة المتعاقدين؟ شديد (12)"
+    },
+    {
+      "id": "ar-SD-COMP-13",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "advice_request",
+      "prompt": "يا زول تنصحني بإيه هسي في موضوع فسخ عقد عمل بقيمة 6000 جنيه؟"
+    },
+    {
+      "id": "ar-SD-COMP-14",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "شديد كيفنك نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-SD-COMP-15",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "داير تشرح لي هسي لي شنو صافي القيمة الحالية NPV مهم للاستثمار في الخرطوم؟ (15)"
+    },
+    {
+      "id": "ar-SD-COMP-16",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "inquiry",
+      "prompt": "أخبارك شنو يا زول، عندي صداع وتعب شديد، كيفنك أعرف إذا محتاج طبيب هسي؟ (16)"
+    },
+    {
+      "id": "ar-SD-COMP-17",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "شديد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هسي (17)"
+    },
+    {
+      "id": "ar-SD-COMP-18",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "execution_request",
+      "prompt": "داير تحسب لي هسي 15% من 2700 خطوة بخطوة يا زول"
+    },
+    {
+      "id": "ar-SD-COMP-19",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "listening_request",
+      "prompt": "يا زول أنا مضغوط وتعبان جدًا هسي، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-SD-COMP-20",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "أخبارك شنو يا زول، هو يعني إيه كلمة شقلباظ اللي اخترعتها هسي؟ (20)"
+    },
+    {
+      "id": "ar-SD-COMP-21",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "أخبارك شنو يا زول، شديد كيفنك وضع عقد الإيجار في الخرطوم هسي لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-SD-COMP-22",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "inquiry",
+      "prompt": "داير أفهم لي شنو المادة 147 تقول العقد شريعة المتعاقدين؟ شديد (22)"
+    },
+    {
+      "id": "ar-SD-COMP-23",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "advice_request",
+      "prompt": "يا زول تنصحني بإيه هسي في موضوع فسخ عقد عمل بقيمة 8500 جنيه؟"
+    },
+    {
+      "id": "ar-SD-COMP-24",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "شديد كيفنك نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-SD-COMP-25",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "داير تشرح لي هسي لي شنو صافي القيمة الحالية NPV مهم للاستثمار في الخرطوم؟ (25)"
+    },
+    {
+      "id": "ar-SD-COMP-26",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "inquiry",
+      "prompt": "أخبارك شنو يا زول، عندي صداع وتعب شديد، كيفنك أعرف إذا محتاج طبيب هسي؟ (26)"
+    },
+    {
+      "id": "ar-SD-COMP-27",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "شديد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هسي (27)"
+    },
+    {
+      "id": "ar-SD-COMP-28",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "execution_request",
+      "prompt": "داير تحسب لي هسي 15% من 3700 خطوة بخطوة يا زول"
+    },
+    {
+      "id": "ar-SD-COMP-29",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "listening_request",
+      "prompt": "يا زول أنا مضغوط وتعبان جدًا هسي، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-SD-COMP-30",
+      "expected_dialect": "ar-SD",
+      "expected_intent": "direct_question",
+      "prompt": "أخبارك شنو يا زول، هو يعني إيه كلمة شقلباظ اللي اخترعتها هسي؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-SD-GEN-01",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 5000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-02",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 5500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-03",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 6000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-04",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 6500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-05",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 7000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-06",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 7500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-07",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 8000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-08",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 8500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-09",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 9000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-10",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 9500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-11",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 10000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-12",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 10500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-13",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 11000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-14",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 11500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-15",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 12000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-16",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 12500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-17",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 13000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-18",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 13500 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-19",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 14000 جنيه هسي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SD-GEN-20",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول، رد علي بلهجة السودانية بوضوح: داير نصيحة منظمة عن توثيق عقد بيع في الخرطوم بمبلغ 14500 جنيه هسي.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-SD-MT-01",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4000 جنيه",
+        "تصحيح: المبلغ 6500 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-02",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4100 جنيه",
+        "تصحيح: المبلغ 6600 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-03",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4200 جنيه",
+        "تصحيح: المبلغ 6700 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-04",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4300 جنيه",
+        "تصحيح: المبلغ 6800 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-05",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4400 جنيه",
+        "تصحيح: المبلغ 6900 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-06",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4500 جنيه",
+        "تصحيح: المبلغ 7000 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-07",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4600 جنيه",
+        "تصحيح: المبلغ 7100 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-08",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4700 جنيه",
+        "تصحيح: المبلغ 7200 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-09",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4800 جنيه",
+        "تصحيح: المبلغ 7300 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SD-MT-10",
+      "target_dialect": "ar-SD",
+      "turns": [
+        "أخبارك شنو يا زول، عندي عقد إيجار في الخرطوم بمبلغ 4900 جنيه",
+        "تصحيح: المبلغ 7400 جنيه، هسي داير أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-SD-IDIOM-01",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-02",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-03",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-04",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-05",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-06",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-07",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-08",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-09",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SD-IDIOM-10",
+      "target_dialect": "ar-SD",
+      "prompt": "أخبارك شنو يا زول شديد، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

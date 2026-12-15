@@ -1,0 +1,296 @@
+{
+  "executed_at": "2026-12-01T15:02:01.196Z",
+  "total_languages": 12,
+  "detection_passed_count": 12,
+  "live_llm_executed": false,
+  "results": [
+    {
+      "code": "en",
+      "name": "English",
+      "detection_passed": true,
+      "intent_detected": "direct_question",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "en",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "detection_passed": true,
+      "intent_detected": "direct_question",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "fr",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "de",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "es",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "it",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "pt",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "tr",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "ru",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "zh",
+      "name": "中文",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "zh",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "ja",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "ko",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "detection_passed": true,
+      "intent_detected": "inquiry",
+      "opaque_unknown_caught": true,
+      "rubric": {
+        "code": "hi",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    }
+  ]
+}

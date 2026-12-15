@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-EG",
+  "dialect_name": "المصرية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-EG-COMP-01",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "إزيك يا هندسة، مفيش إزاي وضع عقد الإيجار في القاهرة دلوقتي لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-EG-COMP-02",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "inquiry",
+      "prompt": "عايز أفهم ليه المادة 147 تقول العقد شريعة المتعاقدين؟ مفيش (2)"
+    },
+    {
+      "id": "ar-EG-COMP-03",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "advice_request",
+      "prompt": "يا هندسة تنصحني بإيه دلوقتي في موضوع فسخ عقد عمل بقيمة 3500 جنيه؟"
+    },
+    {
+      "id": "ar-EG-COMP-04",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "مفيش إزاي نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-EG-COMP-05",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "عايز تشرح لي دلوقتي ليه صافي القيمة الحالية NPV مهم للاستثمار في القاهرة؟ (5)"
+    },
+    {
+      "id": "ar-EG-COMP-06",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "inquiry",
+      "prompt": "إزيك يا هندسة، عندي صداع وتعب مفيش، إزاي أعرف إذا محتاج طبيب دلوقتي؟ (6)"
+    },
+    {
+      "id": "ar-EG-COMP-07",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "مفيش ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح دلوقتي (7)"
+    },
+    {
+      "id": "ar-EG-COMP-08",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "execution_request",
+      "prompt": "عايز تحسب لي دلوقتي 15% من 1700 خطوة بخطوة يا هندسة"
+    },
+    {
+      "id": "ar-EG-COMP-09",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "listening_request",
+      "prompt": "يا هندسة أنا مضغوط وتعبان جدًا دلوقتي، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-EG-COMP-10",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "إزيك يا هندسة، هو يعني إيه كلمة شقلباظ اللي اخترعتها دلوقتي؟ (10)"
+    },
+    {
+      "id": "ar-EG-COMP-11",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "إزيك يا هندسة، مفيش إزاي وضع عقد الإيجار في القاهرة دلوقتي لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-EG-COMP-12",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "inquiry",
+      "prompt": "عايز أفهم ليه المادة 147 تقول العقد شريعة المتعاقدين؟ مفيش (12)"
+    },
+    {
+      "id": "ar-EG-COMP-13",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "advice_request",
+      "prompt": "يا هندسة تنصحني بإيه دلوقتي في موضوع فسخ عقد عمل بقيمة 6000 جنيه؟"
+    },
+    {
+      "id": "ar-EG-COMP-14",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "مفيش إزاي نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-EG-COMP-15",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "عايز تشرح لي دلوقتي ليه صافي القيمة الحالية NPV مهم للاستثمار في القاهرة؟ (15)"
+    },
+    {
+      "id": "ar-EG-COMP-16",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "inquiry",
+      "prompt": "إزيك يا هندسة، عندي صداع وتعب مفيش، إزاي أعرف إذا محتاج طبيب دلوقتي؟ (16)"
+    },
+    {
+      "id": "ar-EG-COMP-17",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "مفيش ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح دلوقتي (17)"
+    },
+    {
+      "id": "ar-EG-COMP-18",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "execution_request",
+      "prompt": "عايز تحسب لي دلوقتي 15% من 2700 خطوة بخطوة يا هندسة"
+    },
+    {
+      "id": "ar-EG-COMP-19",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "listening_request",
+      "prompt": "يا هندسة أنا مضغوط وتعبان جدًا دلوقتي، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-EG-COMP-20",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "إزيك يا هندسة، هو يعني إيه كلمة شقلباظ اللي اخترعتها دلوقتي؟ (20)"
+    },
+    {
+      "id": "ar-EG-COMP-21",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "إزيك يا هندسة، مفيش إزاي وضع عقد الإيجار في القاهرة دلوقتي لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-EG-COMP-22",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "inquiry",
+      "prompt": "عايز أفهم ليه المادة 147 تقول العقد شريعة المتعاقدين؟ مفيش (22)"
+    },
+    {
+      "id": "ar-EG-COMP-23",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "advice_request",
+      "prompt": "يا هندسة تنصحني بإيه دلوقتي في موضوع فسخ عقد عمل بقيمة 8500 جنيه؟"
+    },
+    {
+      "id": "ar-EG-COMP-24",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "مفيش إزاي نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-EG-COMP-25",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "عايز تشرح لي دلوقتي ليه صافي القيمة الحالية NPV مهم للاستثمار في القاهرة؟ (25)"
+    },
+    {
+      "id": "ar-EG-COMP-26",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "inquiry",
+      "prompt": "إزيك يا هندسة، عندي صداع وتعب مفيش، إزاي أعرف إذا محتاج طبيب دلوقتي؟ (26)"
+    },
+    {
+      "id": "ar-EG-COMP-27",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "مفيش ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح دلوقتي (27)"
+    },
+    {
+      "id": "ar-EG-COMP-28",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "execution_request",
+      "prompt": "عايز تحسب لي دلوقتي 15% من 3700 خطوة بخطوة يا هندسة"
+    },
+    {
+      "id": "ar-EG-COMP-29",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "listening_request",
+      "prompt": "يا هندسة أنا مضغوط وتعبان جدًا دلوقتي، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-EG-COMP-30",
+      "expected_dialect": "ar-EG",
+      "expected_intent": "direct_question",
+      "prompt": "إزيك يا هندسة، هو يعني إيه كلمة شقلباظ اللي اخترعتها دلوقتي؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-EG-GEN-01",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 5000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-02",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 5500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-03",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 6000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-04",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 6500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-05",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 7000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-06",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 7500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-07",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 8000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-08",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 8500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-09",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 9000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-10",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 9500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-11",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 10000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-12",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 10500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-13",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 11000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-14",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 11500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-15",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 12000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-16",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 12500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-17",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 13000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-18",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 13500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-19",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 14000 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-EG-GEN-20",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة، رد علي بلهجة المصرية بوضوح: عايز نصيحة منظمة عن توثيق عقد بيع في القاهرة بمبلغ 14500 جنيه دلوقتي.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-EG-MT-01",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4000 جنيه",
+        "تصحيح: المبلغ 6500 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-02",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4100 جنيه",
+        "تصحيح: المبلغ 6600 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-03",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4200 جنيه",
+        "تصحيح: المبلغ 6700 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-04",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4300 جنيه",
+        "تصحيح: المبلغ 6800 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-05",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4400 جنيه",
+        "تصحيح: المبلغ 6900 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-06",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4500 جنيه",
+        "تصحيح: المبلغ 7000 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-07",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4600 جنيه",
+        "تصحيح: المبلغ 7100 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-08",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4700 جنيه",
+        "تصحيح: المبلغ 7200 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-09",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4800 جنيه",
+        "تصحيح: المبلغ 7300 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-EG-MT-10",
+      "target_dialect": "ar-EG",
+      "turns": [
+        "إزيك يا هندسة، عندي عقد إيجار في القاهرة بمبلغ 4900 جنيه",
+        "تصحيح: المبلغ 7400 جنيه، دلوقتي عايز أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-EG-IDIOM-01",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-02",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-03",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-04",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-05",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-06",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-07",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-08",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-09",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-EG-IDIOM-10",
+      "target_dialect": "ar-EG",
+      "prompt": "إزيك يا هندسة مفيش، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-AE",
+  "dialect_name": "الإماراتية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-AE-COMP-01",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "شحالك يا ريال، وايد كيف وضع عقد الإيجار في دبي الحين لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-AE-COMP-02",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "inquiry",
+      "prompt": "أبغي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ وايد (2)"
+    },
+    {
+      "id": "ar-AE-COMP-03",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "advice_request",
+      "prompt": "يا ريال تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 3500 درهم؟"
+    },
+    {
+      "id": "ar-AE-COMP-04",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "وايد كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-AE-COMP-05",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "أبغي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في دبي؟ (5)"
+    },
+    {
+      "id": "ar-AE-COMP-06",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "inquiry",
+      "prompt": "شحالك يا ريال، عندي صداع وتعب وايد، كيف أعرف إذا محتاج طبيب الحين؟ (6)"
+    },
+    {
+      "id": "ar-AE-COMP-07",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "وايد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (7)"
+    },
+    {
+      "id": "ar-AE-COMP-08",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "execution_request",
+      "prompt": "أبغي تحسب لي الحين 15% من 1700 خطوة بخطوة يا ريال"
+    },
+    {
+      "id": "ar-AE-COMP-09",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "listening_request",
+      "prompt": "يا ريال أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-AE-COMP-10",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "شحالك يا ريال، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (10)"
+    },
+    {
+      "id": "ar-AE-COMP-11",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "شحالك يا ريال، وايد كيف وضع عقد الإيجار في دبي الحين لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-AE-COMP-12",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "inquiry",
+      "prompt": "أبغي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ وايد (12)"
+    },
+    {
+      "id": "ar-AE-COMP-13",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "advice_request",
+      "prompt": "يا ريال تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 6000 درهم؟"
+    },
+    {
+      "id": "ar-AE-COMP-14",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "وايد كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-AE-COMP-15",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "أبغي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في دبي؟ (15)"
+    },
+    {
+      "id": "ar-AE-COMP-16",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "inquiry",
+      "prompt": "شحالك يا ريال، عندي صداع وتعب وايد، كيف أعرف إذا محتاج طبيب الحين؟ (16)"
+    },
+    {
+      "id": "ar-AE-COMP-17",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "وايد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (17)"
+    },
+    {
+      "id": "ar-AE-COMP-18",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "execution_request",
+      "prompt": "أبغي تحسب لي الحين 15% من 2700 خطوة بخطوة يا ريال"
+    },
+    {
+      "id": "ar-AE-COMP-19",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "listening_request",
+      "prompt": "يا ريال أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-AE-COMP-20",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "شحالك يا ريال، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (20)"
+    },
+    {
+      "id": "ar-AE-COMP-21",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "شحالك يا ريال، وايد كيف وضع عقد الإيجار في دبي الحين لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-AE-COMP-22",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "inquiry",
+      "prompt": "أبغي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ وايد (22)"
+    },
+    {
+      "id": "ar-AE-COMP-23",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "advice_request",
+      "prompt": "يا ريال تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 8500 درهم؟"
+    },
+    {
+      "id": "ar-AE-COMP-24",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "وايد كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-AE-COMP-25",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "أبغي تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في دبي؟ (25)"
+    },
+    {
+      "id": "ar-AE-COMP-26",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "inquiry",
+      "prompt": "شحالك يا ريال، عندي صداع وتعب وايد، كيف أعرف إذا محتاج طبيب الحين؟ (26)"
+    },
+    {
+      "id": "ar-AE-COMP-27",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "وايد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (27)"
+    },
+    {
+      "id": "ar-AE-COMP-28",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "execution_request",
+      "prompt": "أبغي تحسب لي الحين 15% من 3700 خطوة بخطوة يا ريال"
+    },
+    {
+      "id": "ar-AE-COMP-29",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "listening_request",
+      "prompt": "يا ريال أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-AE-COMP-30",
+      "expected_dialect": "ar-AE",
+      "expected_intent": "direct_question",
+      "prompt": "شحالك يا ريال، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-AE-GEN-01",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 5000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-02",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 5500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-03",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 6000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-04",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 6500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-05",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 7000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-06",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 7500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-07",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 8000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-08",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 8500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-09",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 9000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-10",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 9500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-11",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 10000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-12",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 10500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-13",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 11000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-14",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 11500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-15",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 12000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-16",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 12500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-17",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 13000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-18",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 13500 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-19",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 14000 درهم الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-AE-GEN-20",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال، رد علي بلهجة الإماراتية بوضوح: أبغي نصيحة منظمة عن توثيق عقد بيع في دبي بمبلغ 14500 درهم الحين.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-AE-MT-01",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4000 درهم",
+        "تصحيح: المبلغ 6500 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-02",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4100 درهم",
+        "تصحيح: المبلغ 6600 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-03",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4200 درهم",
+        "تصحيح: المبلغ 6700 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-04",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4300 درهم",
+        "تصحيح: المبلغ 6800 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-05",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4400 درهم",
+        "تصحيح: المبلغ 6900 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-06",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4500 درهم",
+        "تصحيح: المبلغ 7000 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-07",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4600 درهم",
+        "تصحيح: المبلغ 7100 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-08",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4700 درهم",
+        "تصحيح: المبلغ 7200 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-09",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4800 درهم",
+        "تصحيح: المبلغ 7300 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-AE-MT-10",
+      "target_dialect": "ar-AE",
+      "turns": [
+        "شحالك يا ريال، عندي عقد إيجار في دبي بمبلغ 4900 درهم",
+        "تصحيح: المبلغ 7400 درهم، الحين أبغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-AE-IDIOM-01",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-02",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-03",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-04",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-05",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-06",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-07",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-08",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-09",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-AE-IDIOM-10",
+      "target_dialect": "ar-AE",
+      "prompt": "شحالك يا ريال وايد، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-SY",
+  "dialect_name": "السورية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-SY-COMP-01",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك عنجد، كتير شلون وضع عقد الإيجار في دمشق هلق لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-SY-COMP-02",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كتير (2)"
+    },
+    {
+      "id": "ar-SY-COMP-03",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "advice_request",
+      "prompt": "عنجد تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 3500 ليرة؟"
+    },
+    {
+      "id": "ar-SY-COMP-04",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كتير شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-SY-COMP-05",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في دمشق؟ (5)"
+    },
+    {
+      "id": "ar-SY-COMP-06",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك عنجد، عندي صداع وتعب كتير، شلون أعرف إذا محتاج طبيب هلق؟ (6)"
+    },
+    {
+      "id": "ar-SY-COMP-07",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كتير ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (7)"
+    },
+    {
+      "id": "ar-SY-COMP-08",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 1700 خطوة بخطوة عنجد"
+    },
+    {
+      "id": "ar-SY-COMP-09",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "listening_request",
+      "prompt": "عنجد أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-SY-COMP-10",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك عنجد، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (10)"
+    },
+    {
+      "id": "ar-SY-COMP-11",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك عنجد، كتير شلون وضع عقد الإيجار في دمشق هلق لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-SY-COMP-12",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كتير (12)"
+    },
+    {
+      "id": "ar-SY-COMP-13",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "advice_request",
+      "prompt": "عنجد تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 6000 ليرة؟"
+    },
+    {
+      "id": "ar-SY-COMP-14",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كتير شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-SY-COMP-15",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في دمشق؟ (15)"
+    },
+    {
+      "id": "ar-SY-COMP-16",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك عنجد، عندي صداع وتعب كتير، شلون أعرف إذا محتاج طبيب هلق؟ (16)"
+    },
+    {
+      "id": "ar-SY-COMP-17",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كتير ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (17)"
+    },
+    {
+      "id": "ar-SY-COMP-18",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 2700 خطوة بخطوة عنجد"
+    },
+    {
+      "id": "ar-SY-COMP-19",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "listening_request",
+      "prompt": "عنجد أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-SY-COMP-20",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك عنجد، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (20)"
+    },
+    {
+      "id": "ar-SY-COMP-21",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك عنجد، كتير شلون وضع عقد الإيجار في دمشق هلق لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-SY-COMP-22",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ كتير (22)"
+    },
+    {
+      "id": "ar-SY-COMP-23",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "advice_request",
+      "prompt": "عنجد تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 8500 ليرة؟"
+    },
+    {
+      "id": "ar-SY-COMP-24",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كتير شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-SY-COMP-25",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في دمشق؟ (25)"
+    },
+    {
+      "id": "ar-SY-COMP-26",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك عنجد، عندي صداع وتعب كتير، شلون أعرف إذا محتاج طبيب هلق؟ (26)"
+    },
+    {
+      "id": "ar-SY-COMP-27",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كتير ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (27)"
+    },
+    {
+      "id": "ar-SY-COMP-28",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 3700 خطوة بخطوة عنجد"
+    },
+    {
+      "id": "ar-SY-COMP-29",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "listening_request",
+      "prompt": "عنجد أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-SY-COMP-30",
+      "expected_dialect": "ar-SY",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك عنجد، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-SY-GEN-01",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 5000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-02",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 5500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-03",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 6000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-04",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 6500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-05",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 7000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-06",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 7500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-07",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 8000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-08",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 8500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-09",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 9000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-10",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 9500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-11",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 10000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-12",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 10500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-13",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 11000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-14",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 11500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-15",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 12000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-16",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 12500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-17",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 13000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-18",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 13500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-19",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 14000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-SY-GEN-20",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد، رد علي بلهجة السورية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في دمشق بمبلغ 14500 ليرة هلق.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-SY-MT-01",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4000 ليرة",
+        "تصحيح: المبلغ 6500 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-02",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4100 ليرة",
+        "تصحيح: المبلغ 6600 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-03",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4200 ليرة",
+        "تصحيح: المبلغ 6700 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-04",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4300 ليرة",
+        "تصحيح: المبلغ 6800 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-05",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4400 ليرة",
+        "تصحيح: المبلغ 6900 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-06",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4500 ليرة",
+        "تصحيح: المبلغ 7000 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-07",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4600 ليرة",
+        "تصحيح: المبلغ 7100 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-08",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4700 ليرة",
+        "تصحيح: المبلغ 7200 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-09",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4800 ليرة",
+        "تصحيح: المبلغ 7300 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-SY-MT-10",
+      "target_dialect": "ar-SY",
+      "turns": [
+        "كيفك عنجد، عندي عقد إيجار في دمشق بمبلغ 4900 ليرة",
+        "تصحيح: المبلغ 7400 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-SY-IDIOM-01",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-02",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-03",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-04",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-05",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-06",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-07",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-08",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-09",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-SY-IDIOM-10",
+      "target_dialect": "ar-SY",
+      "prompt": "كيفك عنجد كتير، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

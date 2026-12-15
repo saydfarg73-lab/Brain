@@ -1,0 +1,39 @@
+{
+  "report_version": "2.0.0",
+  "honesty_declaration": "No GPU LoRA/SFT/DPO weight training has been executed inside this Node.js sandbox, and no multi-GB GGUF weights are mounted here. Therefore, post-training GGUF accuracy numbers and GPU training status remain NOT_TESTED / NOT_YET_TRAINED rather than fabricated.",
+  "separation_of_concerns": {
+    "dialogue_engine_improvements": "Implemented and verified live in brain/natural_dialogue_engine.mjs, brain/dialogue_context_manager.mjs, and brain/dialect_intelligence.mjs v2 (non-destructive normalization separating raw_text from orthographic_search_key, OOS dialect evaluation, context stack, listening mode, typo tolerance, idiom recognition, and quality gate).",
+    "retrieval_improvements": "Implemented in brain/knowledge_retrieval.mjs v2 with strict PRIMARY_TEXT vs COMMENTARY separation, authority/version/jurisdiction/SHA-256 provenance; strictly distinct from model weight training.",
+    "reasoning_and_training_hygiene": "Implemented in brain/reasoning_engine.mjs (5-stage reasoning + 8-domain verifiers) and training/prepare_dataset.mjs (license allowlist + cluster zero-leakage split + --dry_run); requires external GPU (>=24 GB VRAM) for real weight training."
+  },
+  "models_comparison": {
+    "baseline_preserved": {
+      "id": "Qwen3-1.7B (existing local user file; official HF repo hosts Qwen3-1.7B-Q8_0.gguf)",
+      "status": "PRESERVED_UNTOUCHED_ON_USER_DEVICE",
+      "gguf_eval_in_this_sandbox": "BLOCKED_NOT_MOUNTED_REQUIRES_LOCAL_LLAMA_SERVER"
+    },
+    "candidate_target": {
+      "id": "Qwen3-4B-Q4_K_M",
+      "status": "CANDIDATE_FOR_CANARY_AFTER_DOWNLOAD",
+      "gguf_eval_in_this_sandbox": "BLOCKED_NOT_MOUNTED_REQUIRES_LOCAL_LLAMA_SERVER"
+    },
+    "lora_adapter": {
+      "id": "alhelbawey-polymath-ar-dialects-legal-v1",
+      "status": "NOT_YET_TRAINED_REQUIRES_EXTERNAL_GPU",
+      "files_produced": [],
+      "expected_artifact": "weights/trained/alhelbawey-polymath-v1-lora.gguf"
+    }
+  },
+  "diagnosed_weaknesses_and_remediation": [
+    {
+      "area": "Free-form natural dialect generation (Maghrebi MA/DZ/TN/LY, Sudanese, Iraqi, Omani, Bahraini)",
+      "root_cause": "Small base models (1.7B) exhibit MSA drift or French/MSA mixing on Maghrebi & Sudanese turns without targeted QLoRA SFT + DPO.",
+      "recommended_licensed_datasets": [
+        "MADAR / NADI-aligned open dialect corpora (CC-BY-4.0)",
+        "Curated bilingual/dialectal multi-turn dialogues (Apache-2.0)",
+        "Alhelbawey anti-hallucination DPO pairs (Apache-2.0)"
+      ],
+      "training_method": "QLoRA SFT (r=16, alpha=32, max_seq_length=8192) followed by DPO (beta=0.1) on external GPU, then convert_lora_to_gguf.py."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "executed_at": "2026-12-01T15:01:59.103Z",
+    "total": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "V2-NORM-OOS-01",
+      "name": "Non-Destructive Normalization & Out-of-Sample Dialects",
+      "status": "PASS",
+      "passed": true,
+      "score": "11/11",
+      "details": [
+        {
+          "id": "OOS-PRESERVE-01",
+          "ok": true,
+          "detected": "ar-MSA",
+          "ortho": "راجع ملف جديد واي عقد ايجار قبل التوقيع"
+        },
+        {
+          "id": "OOS-EG-01",
+          "ok": true,
+          "detected": "ar-EG",
+          "ortho": "لو سمحت يا استاذ، الشقة دي اتاجرت من غير وصل ودلوقتي المالك بيطردنا"
+        },
+        {
+          "id": "OOS-SA-01",
+          "ok": true,
+          "detected": "ar-SA",
+          "ortho": "هلا والله، ابغي اعرف وش السالفة لو الكفيل رفض ينقل الكفالة في الرياض؟"
+        },
+        {
+          "id": "OOS-AE-01",
+          "ok": true,
+          "detected": "ar-AE",
+          "ortho": "شحالك، عندي رمسة مهمة بخصوص عقد عمل في دبي والمبلغ بالدرهم"
+        },
+        {
+          "id": "OOS-SY-01",
+          "ok": true,
+          "detected": "ar-SY",
+          "ortho": "عنجد بدي افهم كيف الوضع القانوني بدمشق هلق اذا انفسخ العقد"
+        },
+        {
+          "id": "OOS-IQ-01",
+          "ok": true,
+          "detected": "ar-IQ",
+          "ortho": "يمعود شكو ماكو، اني گاعد انتظر الرد علي قضيتي ببغداد كلش مستعجل"
+        },
+        {
+          "id": "OOS-SD-01",
+          "ok": true,
+          "detected": "ar-SD",
+          "ortho": "يا زول اخبارك شنو، انا داير استفسر هسي عن عقد في الخرطوم"
+        },
+        {
+          "id": "OOS-MA-01",
+          "ok": true,
+          "detected": "ar-MA",
+          "ortho": "خويا بغيت نعرف واش هاد العقد قانوني في الدار البيضاء حيت مهم بزاف"
+        },
+        {
+          "id": "OOS-TN-01",
+          "ok": true,
+          "detected": "ar-TN",
+          "ortho": "عيشك خويا، نحب نعرف توا شنوة الاجراء القانوني في تونس برشا ناس يسالوا"
+        },
+        {
+          "id": "OOS-MSA-01",
+          "ok": true,
+          "detected": "ar-MSA",
+          "ortho": "ما الاثار القانونية المترتبة علي القوة القاهرة وفق احكام القانون المدني؟"
+        },
+        {
+          "id": "OOS-CS-01",
+          "ok": true,
+          "detected": "ar-EG",
+          "ortho": "عايز اراجع ال force majeure clause قبل ال renewal"
+        }
+      ]
+    },
+    {
+      "id": "V2-KB-SEPARATION-02",
+      "name": "Primary Text vs Commentary Separation + Versioning + SHA-256",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "kbStats": {
+          "primary_count": 6,
+          "commentary_count": 2
+        },
+        "primary_ids": [
+          "egy-civil-147",
+          "egy-civil-163"
+        ],
+        "commentary_ids": [
+          "atya-contract-audit"
+        ]
+      }
+    },
+    {
+      "id": "V2-REASONING-5STAGE-03",
+      "name": "5-Stage Reasoning & Deterministic Domain Verifiers (Math/Eng/Econ/Sci/Med/Trans)",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "quad": [
+          3,
+          2
+        ],
+        "ohm": {
+          "V_volts": 24,
+          "R_ohms": 6,
+          "I_amperes": 4,
+          "P_watts": 96
+        },
+        "econ": {
+          "principal": 10000,
+          "rate_pct": 10,
+          "years": 2,
+          "future_value": 12100,
+          "net_gain": 2100
+        },
+        "thermo": {
+          "Q_joules": 500,
+          "W_joules": 200,
+          "delta_U_joules": 300
+        },
+        "med_red_flag": true,
+        "trans_route": "translation"
+      }
+    },
+    {
+      "id": "V2-DATASET-LEAKAGE-LICENSE-04",
+      "name": "Dataset License Allowlist & Cluster Zero-Leakage Gate",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "input_total": 6,
+        "rejected_invalid": 0,
+        "rejected_unlicensed_or_missing_source": 1,
+        "rejected_exact_duplicate": 0,
+        "rejected_contaminated": 1,
+        "rejected_contradiction": 0,
+        "kept_clean": 4,
+        "zero_leakage_verified": true
+      }
+    },
+    {
+      "id": "V2-WEIGHT-VERIFIER-NEGATIVE-05",
+      "name": "Strict 4-Stage Weight Verifier Rejects Fake/Corrupt/Mismatched GGUF",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "dummy_rejected": true,
+        "bad_magic_rejected": true,
+        "zero_tensor_rejected": true,
+        "sha_mismatch_rejected": true
+      }
+    }
+  ]
+}

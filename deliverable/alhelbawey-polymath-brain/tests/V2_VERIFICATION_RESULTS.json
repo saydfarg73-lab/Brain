@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "executed_at": "2026-12-01T19:30:19.633Z",
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "V2-NORM-OOS-MULTISCRIPT-01",
+      "name": "Non-Destructive Normalization, Amazigh/Darija/FR/EN Code-Switching, UNVERIFIED Untested & 4-Axis Eval",
+      "status": "PASS",
+      "passed": true,
+      "score": "11/11",
+      "details": {
+        "oos_score": "11/11",
+        "maghrebi_quad_switch": [
+          "ber",
+          "fr",
+          "en"
+        ],
+        "untested_lang_code": "unknown",
+        "offline_cert_status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "V2-KB-SEPARATION-SHA256-02",
+      "name": "Art. 163 Verbatim Separation, Independent SHA-256 Tamper Rejection & Anti-Over-Retrieval",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "art163_clean": "كل خطأ سبب ضررًا للغير يلزم من ارتكبه بالتعويض.",
+        "valid_sha_status": "SHA256_INDEPENDENTLY_VERIFIED",
+        "tamper_rejected_status": "SHA256_MISMATCH_OR_TAMPERED",
+        "art147_hits": [
+          "egy-civil-147"
+        ]
+      }
+    },
+    {
+      "id": "V2-REASONING-5STAGE-AUDIT-03",
+      "name": "Real 5-Stage Execution Order & Stage 5 Post-Generation Audit on Actual Drafts",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "stage5_before_draft": "PENDING_POST_GENERATION_AUDIT:BLOCKED",
+        "stage5_after_draft": "EXECUTED:PASS",
+        "sha256_verified": true,
+        "execution_order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hallucination_caught_violations": [
+          "MISSING_OR_MISMATCHED_DETERMINISTIC_RESULT",
+          "UNVERIFIED_ARTICLE_IN_DRAFT"
+        ]
+      }
+    },
+    {
+      "id": "V2-MULTIDISCIPLINE-EDGE-CASES-04",
+      "name": "Economics NPV/IRR/FV, Math (-2^2=-4, 1/0), Eng Contradictions, Med Triage-Only, Law Jurisdiction & Tech Params",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "npv": 243.426,
+        "irr_pct": 21.6478,
+        "neg_power": -4,
+        "paren_power": 4,
+        "div_zero_verified": false,
+        "eng_contradict_err": "CONTRADICTORY_ELECTRICAL_INPUTS",
+        "med_verified": false,
+        "law_mismatch_verified": false,
+        "law_match_verified": true,
+        "tech_17b_ram_gb": 2.72,
+        "unknown_model_verified": false
+      }
+    },
+    {
+      "id": "V2-DATASET-PROVENANCE-ZERO-LEAKAGE-05",
+      "name": "Dataset Provenance Rejection, Auto-Clustered Paraphrases, Seeded Splits & Empty Split Rejection",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "rejected_unverified_bare_apache": 1,
+        "paraphrases_kept_same_split": "test === test",
+        "cross_split_leakage_count": 0,
+        "empty_split_rejected": true,
+        "reproducible_seed_match": true
+      }
+    },
+    {
+      "id": "V2-DIALOGUE-MEMORY-QC-06",
+      "name": "Darija Question Not Misclassified as Correction, Empty QC Rejection & Unverified User Memory + Conflicts",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "darija_intent": "direct_question",
+        "jurisdiction_preserved": "Egypt",
+        "empty_qc_passed": false,
+        "user_memory_verified_flag": false,
+        "conflict_detected": true
+      }
+    },
+    {
+      "id": "V2-WEIGHTS-AND-PRESERVATION-07",
+      "name": "4-Stage GGUF Negative Rejections, Qwen3-1.7B Protection & Rollback Snapshot Preservation",
+      "status": "PASS",
+      "passed": true,
+      "details": {
+        "dummy_rejected": true,
+        "bad_magic_rejected": true,
+        "zero_tensor_rejected": true,
+        "sha_mismatch_rejected": true,
+        "qwen3_17b_protected": true,
+        "rollback_snapshot_preserved": true
+      }
+    }
+  ]
+}

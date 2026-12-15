@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-PS",
+  "dialect_name": "الفلسطينية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-PS-COMP-01",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، إشي كيف وضع عقد الإيجار في القدس هلقيت لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-PS-COMP-02",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ إشي (2)"
+    },
+    {
+      "id": "ar-PS-COMP-03",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "advice_request",
+      "prompt": "يا زلمة تنصحني بإيه هلقيت في موضوع فسخ عقد عمل بقيمة 3500 شيكل؟"
+    },
+    {
+      "id": "ar-PS-COMP-04",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "إشي كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-PS-COMP-05",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلقيت ليش صافي القيمة الحالية NPV مهم للاستثمار في القدس؟ (5)"
+    },
+    {
+      "id": "ar-PS-COMP-06",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك يا زلمة، عندي صداع وتعب إشي، كيف أعرف إذا محتاج طبيب هلقيت؟ (6)"
+    },
+    {
+      "id": "ar-PS-COMP-07",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "إشي ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلقيت (7)"
+    },
+    {
+      "id": "ar-PS-COMP-08",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلقيت 15% من 1700 خطوة بخطوة يا زلمة"
+    },
+    {
+      "id": "ar-PS-COMP-09",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "listening_request",
+      "prompt": "يا زلمة أنا مضغوط وتعبان جدًا هلقيت، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-PS-COMP-10",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلقيت؟ (10)"
+    },
+    {
+      "id": "ar-PS-COMP-11",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، إشي كيف وضع عقد الإيجار في القدس هلقيت لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-PS-COMP-12",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ إشي (12)"
+    },
+    {
+      "id": "ar-PS-COMP-13",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "advice_request",
+      "prompt": "يا زلمة تنصحني بإيه هلقيت في موضوع فسخ عقد عمل بقيمة 6000 شيكل؟"
+    },
+    {
+      "id": "ar-PS-COMP-14",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "إشي كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-PS-COMP-15",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلقيت ليش صافي القيمة الحالية NPV مهم للاستثمار في القدس؟ (15)"
+    },
+    {
+      "id": "ar-PS-COMP-16",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك يا زلمة، عندي صداع وتعب إشي، كيف أعرف إذا محتاج طبيب هلقيت؟ (16)"
+    },
+    {
+      "id": "ar-PS-COMP-17",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "إشي ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلقيت (17)"
+    },
+    {
+      "id": "ar-PS-COMP-18",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلقيت 15% من 2700 خطوة بخطوة يا زلمة"
+    },
+    {
+      "id": "ar-PS-COMP-19",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "listening_request",
+      "prompt": "يا زلمة أنا مضغوط وتعبان جدًا هلقيت، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-PS-COMP-20",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلقيت؟ (20)"
+    },
+    {
+      "id": "ar-PS-COMP-21",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، إشي كيف وضع عقد الإيجار في القدس هلقيت لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-PS-COMP-22",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ إشي (22)"
+    },
+    {
+      "id": "ar-PS-COMP-23",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "advice_request",
+      "prompt": "يا زلمة تنصحني بإيه هلقيت في موضوع فسخ عقد عمل بقيمة 8500 شيكل؟"
+    },
+    {
+      "id": "ar-PS-COMP-24",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "إشي كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-PS-COMP-25",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلقيت ليش صافي القيمة الحالية NPV مهم للاستثمار في القدس؟ (25)"
+    },
+    {
+      "id": "ar-PS-COMP-26",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك يا زلمة، عندي صداع وتعب إشي، كيف أعرف إذا محتاج طبيب هلقيت؟ (26)"
+    },
+    {
+      "id": "ar-PS-COMP-27",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "إشي ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلقيت (27)"
+    },
+    {
+      "id": "ar-PS-COMP-28",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلقيت 15% من 3700 خطوة بخطوة يا زلمة"
+    },
+    {
+      "id": "ar-PS-COMP-29",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "listening_request",
+      "prompt": "يا زلمة أنا مضغوط وتعبان جدًا هلقيت، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-PS-COMP-30",
+      "expected_dialect": "ar-PS",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك يا زلمة، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلقيت؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-PS-GEN-01",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 5000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-02",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 5500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-03",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 6000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-04",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 6500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-05",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 7000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-06",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 7500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-07",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 8000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-08",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 8500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-09",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 9000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-10",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 9500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-11",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 10000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-12",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 10500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-13",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 11000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-14",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 11500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-15",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 12000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-16",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 12500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-17",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 13000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-18",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 13500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-19",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 14000 شيكل هلقيت.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-PS-GEN-20",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة، رد علي بلهجة الفلسطينية بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في القدس بمبلغ 14500 شيكل هلقيت.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-PS-MT-01",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4000 شيكل",
+        "تصحيح: المبلغ 6500 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-02",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4100 شيكل",
+        "تصحيح: المبلغ 6600 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-03",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4200 شيكل",
+        "تصحيح: المبلغ 6700 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-04",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4300 شيكل",
+        "تصحيح: المبلغ 6800 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-05",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4400 شيكل",
+        "تصحيح: المبلغ 6900 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-06",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4500 شيكل",
+        "تصحيح: المبلغ 7000 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-07",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4600 شيكل",
+        "تصحيح: المبلغ 7100 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-08",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4700 شيكل",
+        "تصحيح: المبلغ 7200 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-09",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4800 شيكل",
+        "تصحيح: المبلغ 7300 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-PS-MT-10",
+      "target_dialect": "ar-PS",
+      "turns": [
+        "كيفك يا زلمة، عندي عقد إيجار في القدس بمبلغ 4900 شيكل",
+        "تصحيح: المبلغ 7400 شيكل، هلقيت بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-PS-IDIOM-01",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-02",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-03",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-04",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-05",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-06",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-07",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-08",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-09",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-PS-IDIOM-10",
+      "target_dialect": "ar-PS",
+      "prompt": "كيفك يا زلمة إشي، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

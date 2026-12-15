@@ -1,0 +1,25 @@
+{
+  "adapter_id": "alhelbawey-polymath-ar-dialects-legal-v1",
+  "target_base_model": "Qwen/Qwen3-4B",
+  "compatible_gguf": "Qwen3-4B-Q4_K_M.gguf",
+  "status": "NOT_YET_TRAINED_REQUIRES_EXTERNAL_GPU",
+  "honesty_declaration": "This file defines the exact LoRA specification for external GPU training. No adapter binary is bundled because GPU training has not been executed in this environment.",
+  "lora_config": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "output_artifact": "alhelbawey-polymath-v1-lora.gguf",
+  "expected_sha256": null
+}

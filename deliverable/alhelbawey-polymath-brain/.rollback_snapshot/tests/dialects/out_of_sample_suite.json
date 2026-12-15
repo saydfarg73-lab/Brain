@@ -1,0 +1,74 @@
+{
+  "suite_name": "Independent Out-of-Sample Dialect & Meaning-Preserving Normalization Suite",
+  "leakage_policy": "Prompts are independently authored natural utterances NOT generated from VARIETY_PROFILES or REGIONAL_LEXICONS templates.",
+  "cases": [
+    {
+      "id": "OOS-PRESERVE-01",
+      "type": "meaning_preservation",
+      "prompt": "راجع ملف جديد وأي عقد إيجار قبل التوقيع",
+      "must_contain_in_ortho_key": ["ملف جديد", "اي عقد"],
+      "must_not_corrupt": ["ملفي", "ما عقد"]
+    },
+    {
+      "id": "OOS-EG-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "لو سمحت يا أستاذ، الشقة دي اتأجرت من غير وصل ودلوقتي المالك بيطردنا",
+      "expected_dialect": "ar-EG"
+    },
+    {
+      "id": "OOS-SA-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "هلا والله، أبغى أعرف وش السالفة لو الكفيل رفض ينقل الكفالة في الرياض؟",
+      "expected_dialect": "ar-SA"
+    },
+    {
+      "id": "OOS-AE-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "شحالك، عندي رمسة مهمة بخصوص عقد عمل في دبي والمبلغ بالدرهم",
+      "expected_dialect": "ar-AE"
+    },
+    {
+      "id": "OOS-SY-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "عنجد بدي أفهم كيف الوضع القانوني بدمشق هلق إذا انفسخ العقد",
+      "expected_dialect": "ar-SY"
+    },
+    {
+      "id": "OOS-IQ-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "يمعود شكو ماكو، آني گاعد أنتظر الرد على قضيتي ببغداد كلش مستعجل",
+      "expected_dialect": "ar-IQ"
+    },
+    {
+      "id": "OOS-SD-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "يا زول أخبارك شنو، أنا داير أستفسر هسي عن عقد في الخرطوم",
+      "expected_dialect": "ar-SD"
+    },
+    {
+      "id": "OOS-MA-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "خويا بغيت نعرف واش هاد العقد قانوني في الدار البيضاء حيت مهم بزاف",
+      "expected_dialect": "ar-MA"
+    },
+    {
+      "id": "OOS-TN-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "عيشك خويا، نحب نعرف توا شنوة الإجراء القانوني في تونس برشا ناس يسألوا",
+      "expected_dialect": "ar-TN"
+    },
+    {
+      "id": "OOS-MSA-01",
+      "type": "dialect_out_of_sample",
+      "prompt": "ما الآثار القانونية المترتبة على القوة القاهرة وفق أحكام القانون المدني؟",
+      "expected_dialect": "ar-MSA"
+    },
+    {
+      "id": "OOS-CS-01",
+      "type": "code_switching",
+      "prompt": "عايز أراجع الـ force majeure clause قبل الـ renewal",
+      "expected_dialect": "ar-EG",
+      "expect_code_switching": true
+    }
+  ]
+}

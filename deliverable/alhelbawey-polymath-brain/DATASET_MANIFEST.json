@@ -1,0 +1,92 @@
+{
+  "manifest_version": "2.0.0",
+  "curation_policy": "Strict allowlist only (Apache-2.0, MIT, CC-BY-4.0, CC-BY-SA-4.0, CC0, ODC-By, Public Domain). Every record must include explicit license, non-empty source provenance, and pass cluster-aware zero-leakage verification against all test benchmarks.",
+  "split_strategy": "Group-aware cluster splitting (zero cluster overlap between train/val/test) + Jaccard >= 0.72 contamination rejection against tests/test_cases.json, tests/natural_dialogue/scenarios.json, and tests/dialects/out_of_sample_suite.json.",
+  "split_ratios": {
+    "train": 0.90,
+    "validation": 0.05,
+    "test": 0.05
+  },
+  "allowed_licenses": [
+    "Apache-2.0",
+    "MIT",
+    "CC-BY-4.0",
+    "CC-BY-SA-4.0",
+    "CC0",
+    "ODC-By",
+    "Public Domain",
+    "Public Domain Statute"
+  ],
+  "datasets": [
+    {
+      "id": "ar-msa-reasoning-instruct",
+      "domain": "Arabic MSA Reasoning & QA",
+      "source_example": "CIDAR / Bactrian-X Arabic subset (verified slice)",
+      "provenance_url": "https://huggingface.co/datasets/MBZUAI/Bactrian-X",
+      "license": "CC-BY-4.0",
+      "languages": ["ar-MSA"],
+      "purpose": "Structured instruction following, logical comparison, and MSA fluency",
+      "target_proportion_pct": 18
+    },
+    {
+      "id": "ar-dialects-multi-region",
+      "domain": "Arabic Dialects (Egyptian, Gulf, Levantine, Maghrebi, Iraqi, Sudanese)",
+      "source_example": "NADI / MADAR open-licensed dialect slices (verify per-dataset license before download)",
+      "provenance_url": "https://camel.abudhabi.nyu.edu/madar/",
+      "license": "CC-BY-4.0",
+      "languages": ["ar-EG", "ar-SA", "ar-AE", "ar-LB", "ar-SY", "ar-IQ", "ar-SD", "ar-MA", "ar-DZ", "ar-TN"],
+      "purpose": "Understanding regional idioms and replying naturally without MSA drift",
+      "target_proportion_pct": 22
+    },
+    {
+      "id": "legal-atya-mind-bilingual",
+      "domain": "Law & Jurisprudence (ATYA LEGAL MIND)",
+      "source_example": "Egyptian Civil Code No. 131/1948 + Eur-Lex Multilingual Open Legal",
+      "provenance_url": "https://eur-lex.europa.eu/",
+      "license": "Public Domain Statute",
+      "languages": ["ar-MSA", "en", "fr"],
+      "purpose": "Statutory analysis, contract clause comparison, strict citation hygiene",
+      "target_proportion_pct": 15
+    },
+    {
+      "id": "stem-math-engineering-econ",
+      "domain": "Mathematics, Engineering, Natural Sciences, Economics, Software",
+      "source_example": "GSM8K (MIT) / OpenStax STEM (CC-BY-4.0) / SciQ (CC-BY-NC excluded; use MIT/CC-BY subsets only)",
+      "provenance_url": "https://huggingface.co/datasets/openai/gsm8k",
+      "license": "MIT",
+      "languages": ["en", "ar-MSA"],
+      "purpose": "Multi-step mathematical derivations, engineering unit checks, economic reasoning",
+      "target_proportion_pct": 20
+    },
+    {
+      "id": "medical-evidence-triage",
+      "domain": "Medical Knowledge & Safe Triage",
+      "source_example": "PubMedQA (MIT) / MedMCQA (MIT)",
+      "provenance_url": "https://huggingface.co/datasets/qiaojin/PubMedQA",
+      "license": "MIT",
+      "languages": ["en", "ar-MSA"],
+      "purpose": "Evidence-based biomedical explanation with mandatory non-diagnostic safety notice",
+      "target_proportion_pct": 8
+    },
+    {
+      "id": "multilingual-translation-parallel",
+      "domain": "High-Precision Multilingual Translation",
+      "source_example": "FLORES-200 open parallel slices (ar, en, fr, de, es, tr)",
+      "provenance_url": "https://huggingface.co/datasets/facebook/flores",
+      "license": "CC-BY-SA-4.0",
+      "languages": ["ar", "en", "fr", "de", "es", "tr"],
+      "purpose": "Bidirectional legal, technical, and natural dialect-to-MSA/English translation",
+      "target_proportion_pct": 9
+    },
+    {
+      "id": "anti-hallucination-dpo-pairs",
+      "domain": "Truthfulness, Epistemic Calibration & Refusal (DPO)",
+      "source_example": "Alhelbawey Project-Authored Anti-Hallucination & Unknown-Admission DPO Pairs",
+      "provenance_url": "internal://alhelbawey-dpo-authored",
+      "license": "Apache-2.0",
+      "languages": ["ar-MSA", "ar-EG", "en"],
+      "purpose": "Distinguish confirmed fact vs inference vs unknown; refuse fabricating laws/references",
+      "target_proportion_pct": 8
+    }
+  ]
+}

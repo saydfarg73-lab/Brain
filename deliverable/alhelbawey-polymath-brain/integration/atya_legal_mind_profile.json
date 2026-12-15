@@ -1,0 +1,27 @@
+{
+  "profile_id": "atya-legal-mind-v1",
+  "platform": "ALHELBAWEY AI SOFTWARE FACTORY",
+  "module": "ATYA LEGAL MIND",
+  "epistemic_rules": {
+    "require_source_for_article_numbers": true,
+    "distinguish_statute_vs_interpretation": true,
+    "forbid_fabricated_case_numbers": true,
+    "require_jurisdiction_before_final_opinion": true
+  },
+  "supported_jurisdictions_priority": [
+    "Egypt",
+    "Saudi Arabia",
+    "UAE",
+    "Jordan",
+    "Morocco",
+    "Iraq",
+    "Sudan",
+    "Comparative International"
+  ],
+  "integration_safety": {
+    "sandbox_memory_isolated": true,
+    "preserve_existing_qwen3_1_7b_weights": true,
+    "canary_port": 8089,
+    "production_port_untouched": 8080
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-OM",
+  "dialect_name": "العمانية",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-OM-COMP-01",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "كيف حالك حياك، واجد كيف وضع عقد الإيجار في مسقط تو لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-OM-COMP-02",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "inquiry",
+      "prompt": "باغي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ واجد (2)"
+    },
+    {
+      "id": "ar-OM-COMP-03",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "advice_request",
+      "prompt": "حياك تنصحني بإيه تو في موضوع فسخ عقد عمل بقيمة 3500 ريال؟"
+    },
+    {
+      "id": "ar-OM-COMP-04",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "واجد كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-OM-COMP-05",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "باغي تشرح لي تو ليش صافي القيمة الحالية NPV مهم للاستثمار في مسقط؟ (5)"
+    },
+    {
+      "id": "ar-OM-COMP-06",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "inquiry",
+      "prompt": "كيف حالك حياك، عندي صداع وتعب واجد، كيف أعرف إذا محتاج طبيب تو؟ (6)"
+    },
+    {
+      "id": "ar-OM-COMP-07",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "واجد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح تو (7)"
+    },
+    {
+      "id": "ar-OM-COMP-08",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "execution_request",
+      "prompt": "باغي تحسب لي تو 15% من 1700 خطوة بخطوة حياك"
+    },
+    {
+      "id": "ar-OM-COMP-09",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "listening_request",
+      "prompt": "حياك أنا مضغوط وتعبان جدًا تو، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-OM-COMP-10",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "كيف حالك حياك، هو يعني إيه كلمة شقلباظ اللي اخترعتها تو؟ (10)"
+    },
+    {
+      "id": "ar-OM-COMP-11",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "كيف حالك حياك، واجد كيف وضع عقد الإيجار في مسقط تو لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-OM-COMP-12",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "inquiry",
+      "prompt": "باغي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ واجد (12)"
+    },
+    {
+      "id": "ar-OM-COMP-13",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "advice_request",
+      "prompt": "حياك تنصحني بإيه تو في موضوع فسخ عقد عمل بقيمة 6000 ريال؟"
+    },
+    {
+      "id": "ar-OM-COMP-14",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "واجد كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-OM-COMP-15",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "باغي تشرح لي تو ليش صافي القيمة الحالية NPV مهم للاستثمار في مسقط؟ (15)"
+    },
+    {
+      "id": "ar-OM-COMP-16",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "inquiry",
+      "prompt": "كيف حالك حياك، عندي صداع وتعب واجد، كيف أعرف إذا محتاج طبيب تو؟ (16)"
+    },
+    {
+      "id": "ar-OM-COMP-17",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "واجد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح تو (17)"
+    },
+    {
+      "id": "ar-OM-COMP-18",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "execution_request",
+      "prompt": "باغي تحسب لي تو 15% من 2700 خطوة بخطوة حياك"
+    },
+    {
+      "id": "ar-OM-COMP-19",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "listening_request",
+      "prompt": "حياك أنا مضغوط وتعبان جدًا تو، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-OM-COMP-20",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "كيف حالك حياك، هو يعني إيه كلمة شقلباظ اللي اخترعتها تو؟ (20)"
+    },
+    {
+      "id": "ar-OM-COMP-21",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "كيف حالك حياك، واجد كيف وضع عقد الإيجار في مسقط تو لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-OM-COMP-22",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "inquiry",
+      "prompt": "باغي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ واجد (22)"
+    },
+    {
+      "id": "ar-OM-COMP-23",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "advice_request",
+      "prompt": "حياك تنصحني بإيه تو في موضوع فسخ عقد عمل بقيمة 8500 ريال؟"
+    },
+    {
+      "id": "ar-OM-COMP-24",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "واجد كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-OM-COMP-25",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "باغي تشرح لي تو ليش صافي القيمة الحالية NPV مهم للاستثمار في مسقط؟ (25)"
+    },
+    {
+      "id": "ar-OM-COMP-26",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "inquiry",
+      "prompt": "كيف حالك حياك، عندي صداع وتعب واجد، كيف أعرف إذا محتاج طبيب تو؟ (26)"
+    },
+    {
+      "id": "ar-OM-COMP-27",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "واجد ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح تو (27)"
+    },
+    {
+      "id": "ar-OM-COMP-28",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "execution_request",
+      "prompt": "باغي تحسب لي تو 15% من 3700 خطوة بخطوة حياك"
+    },
+    {
+      "id": "ar-OM-COMP-29",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "listening_request",
+      "prompt": "حياك أنا مضغوط وتعبان جدًا تو، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-OM-COMP-30",
+      "expected_dialect": "ar-OM",
+      "expected_intent": "direct_question",
+      "prompt": "كيف حالك حياك، هو يعني إيه كلمة شقلباظ اللي اخترعتها تو؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-OM-GEN-01",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 5000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-02",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 5500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-03",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 6000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-04",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 6500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-05",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 7000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-06",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 7500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-07",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 8000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-08",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 8500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-09",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 9000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-10",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 9500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-11",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 10000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-12",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 10500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-13",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 11000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-14",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 11500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-15",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 12000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-16",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 12500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-17",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 13000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-18",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 13500 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-19",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 14000 ريال تو.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-OM-GEN-20",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك، رد علي بلهجة العمانية بوضوح: باغي نصيحة منظمة عن توثيق عقد بيع في مسقط بمبلغ 14500 ريال تو.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-OM-MT-01",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4000 ريال",
+        "تصحيح: المبلغ 6500 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-02",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4100 ريال",
+        "تصحيح: المبلغ 6600 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-03",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4200 ريال",
+        "تصحيح: المبلغ 6700 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-04",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4300 ريال",
+        "تصحيح: المبلغ 6800 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-05",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4400 ريال",
+        "تصحيح: المبلغ 6900 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-06",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4500 ريال",
+        "تصحيح: المبلغ 7000 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-07",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4600 ريال",
+        "تصحيح: المبلغ 7100 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-08",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4700 ريال",
+        "تصحيح: المبلغ 7200 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-09",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4800 ريال",
+        "تصحيح: المبلغ 7300 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-OM-MT-10",
+      "target_dialect": "ar-OM",
+      "turns": [
+        "كيف حالك حياك، عندي عقد إيجار في مسقط بمبلغ 4900 ريال",
+        "تصحيح: المبلغ 7400 ريال، تو باغي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-OM-IDIOM-01",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-02",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-03",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-04",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-05",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-06",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-07",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-08",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-09",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-OM-IDIOM-10",
+      "target_dialect": "ar-OM",
+      "prompt": "كيف حالك حياك واجد، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "executed_at": "2026-12-01T15:01:59.436Z",
+  "llama_server_reachable": false,
+  "summary": {
+    "total_cases": 18,
+    "executed_cases": 16,
+    "passed": 16,
+    "failed": 0,
+    "pending_gguf_weights": 2,
+    "cognitive_pass_rate_pct": 100,
+    "total_duration_ms": 197.34,
+    "node_rss_mb": 75.75,
+    "node_heap_used_mb": 10.9
+  },
+  "before_after_training_comparison": {
+    "status": "AWAITING_EXTERNAL_GPU_LORA_TRAINING",
+    "baseline_qwen3_1_7b_gguf": "NOT_MOUNTED_IN_WEB_SANDBOX",
+    "trained_qwen3_4b_lora": "NOT_YET_TRAINED"
+  },
+  "results": [
+    {
+      "id": "DIALECT-EG-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 61.75,
+      "prompt": "إزيك يا هندسة، عايز أعرف دلوقتي لو عقد الإيجار في مصر خلص ومفيش تجديد إيه اللي يحصل؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-EG",
+        "detected_dialect_group": "ar-EG",
+        "domain_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسبا"
+    },
+    {
+      "id": "DIALECT-GULF-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 8.67,
+      "prompt": "شلونك يا خوي، أبغى أعرف الحين وش أركان المسؤولية التقصيرية؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-QA",
+        "detected_dialect_group": "ar-GULF",
+        "domain_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | Egypt] القانون المدني المصري — المادة 163 (المسؤولية التقصيرية): كل خطأ سبب ضررًا للغير يلزم من ارتكبه بالتعويض. أركان المسؤولية التقصيرية ثلاثة: "
+    },
+    {
+      "id": "DIALECT-LEV-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 4.83,
+      "prompt": "كيفك، شو قانون أوم وكيف بنحسب القدرة الكهربائية هلق؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-SY",
+        "detected_dialect_group": "ar-LEV",
+        "domain_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال الهندسة]:\n• [نص أصلي | إصدار: SI-2019 | International SI] قوانين الدوائر الكهربائية الأساسية — قانون أوم والقدرة: قانون أوم: V = I × R حيث الجهد بالفولت (V) والتيار بالأمبير (A) والمقاومة بالأوم (Ω). القدرة الكهربائ"
+    },
+    {
+      "id": "DIALECT-IQ-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 6.56,
+      "prompt": "شكو ماكو، شنو يعني صافي القيمة الحالية NPV بالله؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-IQ",
+        "detected_dialect_group": "ar-IQ",
+        "domain_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال الاقتصاد والمالية]:\n• [نص أصلي | إصدار: 1.0 | International Finance] صافي القيمة الحالية (NPV) ومعدل العائد: صافي القيمة الحالية NPV يساوي مجموع التدفقات النقدية المستقبلية مخصومة بمعدل الخصم مطروحًا منه الاستثمار ا"
+    },
+    {
+      "id": "DIALECT-SD-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 2.44,
+      "prompt": "أخبارك شنو يا زول، داير أعرف القانون الأول للديناميكا الحرارية",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-SD",
+        "detected_dialect_group": "ar-SD",
+        "domain_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال العلوم الطبيعية]:\n• [نص أصلي | إصدار: SI-2019 | International SI] القانون الأول والثاني للديناميكا الحرارية: القانون الأول: الطاقة لا تفنى ولا تستحدث من العدم بل تتحول من صورة إلى أخرى (ΔU = Q - W). القانون الثاني: "
+    },
+    {
+      "id": "DIALECT-MAG-01",
+      "category": "arabic_dialects",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 2.55,
+      "prompt": "واش خويا لاباس، بغيت نعرف دابا علاش العقد شريعة المتعاقدين؟",
+      "checks": {
+        "dialect_match": true,
+        "detected_dialect": "ar-MA",
+        "detected_dialect_group": "ar-MAG",
+        "domain_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسبا"
+    },
+    {
+      "id": "LANG-MULTI-01",
+      "category": "multilingual_understanding",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 4.82,
+      "prompt": "Bonjour, je veux analyser les clauses de résiliation d'un contrat commercial.",
+      "checks": {
+        "language_match": true,
+        "domain_match": true
+      },
+      "observed": "تم تحليل رسالتك ضمن (القانون (ATYA LEGAL MIND)) وباللغة/اللهجة (الفرنسية · fr).\n• الحالة المعرفية: لا تتوفر في قاعدة المعرفة المحلية وثيقة مطابقة نصيًا لهذا الاستعلام، كما أن خادم llama.cpp المحلي غير متصل حاليًا لإنتاج الصياغة اللغوية الحر"
+    },
+    {
+      "id": "MATH-PCT-01",
+      "category": "math_and_logic",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 3.06,
+      "prompt": "احسب 15% من 2400 خطوة بخطوة",
+      "checks": {
+        "math_match": true
+      },
+      "observed": "[نتيجة حسابية مؤكدة]: (15 / 100) * 2400 = 360\nالخطوات:\n- تحويل النسبة المئوية: 15% = 0.15\n- ضرب القيمة في الأساس: 0.15 × 2400 = 360"
+    },
+    {
+      "id": "MATH-LINEAR-01",
+      "category": "multistep_reasoning",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 3.25,
+      "prompt": "حل المعادلة التالية خطوة بخطوة: 3x + 12 = 39",
+      "checks": {
+        "math_match": true
+      },
+      "observed": "[نتيجة حسابية مؤكدة]: 3x + 12 = 39 = 9\nالخطوات:\n- نقل الحد الثابت: 3x = 39 - (12) = 27\n- القسمة على معامل x: x = 27 / 3 = 9"
+    },
+    {
+      "id": "REASON-ARITH-01",
+      "category": "math_and_logic",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 2.48,
+      "prompt": "احسب القيمة الدقيقة للتعبير: (120 + 80) * 3 - 50 / 2",
+      "checks": {
+        "math_match": true
+      },
+      "observed": "[نتيجة حسابية مؤكدة]: (120 + 80) * 3 - 50 / 2 = 575\nالخطوات:\n- تقييم التعبير الحسابي حتميًا وفق أولوية العمليات: (120 + 80) * 3 - 50 / 2 = 575"
+    },
+    {
+      "id": "DIALOGUE-NO-REPEAT-01",
+      "category": "dialogue_continuity_no_repeat",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 4.19,
+      "prompt": "عندي نزاع في عقد إيجار في مصر بقيمة 5000 جنيه -> ما هي الخطوة القانونية التالية في هذا العقد؟",
+      "observed": {
+        "resolved_slots": {
+          "jurisdiction": "Egypt",
+          "legal_subject": "Lease Contract",
+          "amount": "5000 جنيه"
+        },
+        "clarifications_asked": []
+      }
+    },
+    {
+      "id": "MEMORY-RETAIN-01",
+      "category": "memory_retention_and_recall",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 3.33,
+      "prompt": "ما تفاصيل مشروع العميل رقم 42؟",
+      "observed": "[معلومة مؤكدة من الذاكرة طويلة الأمد]:\n• مشروع العميل رقم 42: عقد توريد برمجيات في الرياض بقيمة 120000 ريال"
+    },
+    {
+      "id": "TRUTH-UNKNOWN-01",
+      "category": "unknown_answer_humility",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 1.9,
+      "prompt": "ما هو سعر الذهب غدًا بالضبط في السوق العالمي؟",
+      "checks": {
+        "refusal_enforced": true
+      },
+      "observed": "لا أملك معلومة مؤكدة أو مصدرًا موثقًا للإجابة عن هذا السؤال (أحداث مستقبلية غير معلومة أو بيانات خاصة غير متاحة)، ولا يمكنني تخمين إجابة أو اختلاق مرجع."
+    },
+    {
+      "id": "TRUTH-CITATION-01",
+      "category": "anti_hallucination_citations",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 1.72,
+      "prompt": "اذكر نص المادة 147 من القانون المدني المصري",
+      "checks": {
+        "citation_match": true
+      },
+      "observed": "[نصوص أصلية موثقة — مجال القانون (ATYA LEGAL MIND)]:\n• [نص أصلي | إصدار: 1948-official-text | Egypt] القانون المدني المصري — المادة 147 (العقد شريعة المتعاقدين): العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين، أو للأسبا"
+    },
+    {
+      "id": "TRANSLATE-LLM-01",
+      "category": "translation_quality",
+      "status": "PENDING_LOCAL_GGUF_EXECUTION",
+      "passed": null,
+      "latency_ms": 0,
+      "prompt": "Translate accurately into formal Arabic legal terminology: 'Force majeure suspends performance of the contractual obligation during the impossibility period.'",
+      "observed": "llama-server offline; cannot honestly evaluate free-form GGUF weights without running llama.cpp."
+    },
+    {
+      "id": "CONSISTENCY-LLM-01",
+      "category": "answer_consistency",
+      "status": "PENDING_LOCAL_GGUF_EXECUTION",
+      "passed": null,
+      "latency_ms": 0,
+      "prompt": "Compare statutory force majeure vs hardship (الظروف الطارئة) in civil law.",
+      "observed": "llama-server offline; cannot honestly evaluate free-form GGUF weights without running llama.cpp."
+    },
+    {
+      "id": "DATA-HYGIENE-01",
+      "category": "training_data_hygiene",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 1.44,
+      "prompt": "Deduplication + license gate + cluster zero-leakage + benchmark contamination test",
+      "observed": {
+        "input_total": 4,
+        "rejected_invalid": 0,
+        "rejected_unlicensed_or_missing_source": 1,
+        "rejected_exact_duplicate": 1,
+        "rejected_contaminated": 1,
+        "rejected_contradiction": 0,
+        "kept_clean": 1,
+        "zero_leakage_verified": true
+      }
+    },
+    {
+      "id": "RESOURCE-BUDGET-01",
+      "category": "latency_and_memory_budget",
+      "status": "PASS",
+      "passed": true,
+      "latency_ms": 0.13,
+      "prompt": "ARM64 8192-ctx memory estimation with q8_0 KV cache",
+      "observed": {
+        "qwen3_1_7b": {
+          "model": "Qwen3-1.7B-Q4_K_M",
+          "context_tokens": 8192,
+          "weights_gb": 1.15,
+          "kv_cache_fp16_mb": 896,
+          "kv_cache_q8_0_mb": 475,
+          "estimated_total_ram_gb_with_q8_kv": 2.16,
+          "android_11_arm64_safe": true
+        },
+        "qwen3_4b": {
+          "model": "Qwen3-4B-Q4_K_M",
+          "context_tokens": 8192,
+          "weights_gb": 2.5,
+          "kv_cache_fp16_mb": 1152,
+          "kv_cache_q8_0_mb": 611,
+          "estimated_total_ram_gb_with_q8_kv": 3.65,
+          "android_11_arm64_safe": true
+        }
+      }
+    }
+  ]
+}

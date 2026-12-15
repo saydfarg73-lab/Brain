@@ -1,0 +1,806 @@
+{
+  "executed_at": "2026-12-01T15:02:01.080Z",
+  "llama_server_reachable": false,
+  "total_varieties_tested": 21,
+  "total_benchmark_items": 1470,
+  "varieties": [
+    {
+      "code": "ar-AE",
+      "name_ar": "اللهجة الإماراتية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-AE",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-BH",
+      "name_ar": "اللهجة البحرينية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-BH",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-DZ",
+      "name_ar": "اللهجة الجزائرية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-DZ",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-EG",
+      "name_ar": "اللهجة المصرية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-EG",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-GULF",
+      "name_ar": "اللهجة الخليجية العامة",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-GULF",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-IQ",
+      "name_ar": "اللهجة العراقية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 27,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-IQ",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 18,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 63,
+        "intent_accuracy_pct": 90,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-JO",
+      "name_ar": "اللهجة الأردنية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-JO",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-KW",
+      "name_ar": "اللهجة الكويتية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-KW",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-LB",
+      "name_ar": "اللهجة اللبنانية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-LB",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-LEV",
+      "name_ar": "اللهجة الشامية العامة",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-LEV",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-LY",
+      "name_ar": "اللهجة الليبية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-LY",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-MA",
+      "name_ar": "اللهجة المغربية (الدارجة)",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-MA",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-MAG",
+      "name_ar": "اللهجة المغاربية العامة",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-MAG",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-MSA",
+      "name_ar": "العربية الفصحى",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 27,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-MSA",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 18,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 63,
+        "intent_accuracy_pct": 90,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-OM",
+      "name_ar": "اللهجة العمانية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 27,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-OM",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 18,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 63,
+        "intent_accuracy_pct": 90,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-PS",
+      "name_ar": "اللهجة الفلسطينية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-PS",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-QA",
+      "name_ar": "اللهجة القطرية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-QA",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-SA",
+      "name_ar": "اللهجة السعودية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-SA",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-SD",
+      "name_ar": "اللهجة السودانية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-SD",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-SY",
+      "name_ar": "اللهجة السورية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-SY",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    },
+    {
+      "code": "ar-TN",
+      "name_ar": "اللهجة التونسية",
+      "counts": {
+        "comprehension": 30,
+        "generation": 20,
+        "multi_turn": 10,
+        "idioms": 10,
+        "total": 70
+      },
+      "measured": {
+        "comprehension_passed": 30,
+        "comprehension_total": 30,
+        "multi_turn_passed": 10,
+        "multi_turn_total": 10,
+        "idioms_passed": 10,
+        "idioms_total": 10,
+        "generation_tasks_total": 20,
+        "generation_status": "PENDING_LOCAL_GGUF_EXECUTION"
+      },
+      "rubric": {
+        "code": "ar-TN",
+        "rubric_breakdown": {
+          "intent_and_meaning_20": 20,
+          "language_naturalness_20": null,
+          "dialogue_continuity_15": 15,
+          "dialect_and_idioms_15": 15,
+          "answer_accuracy_15": null,
+          "tone_adaptation_10": 10,
+          "unknown_admission_5": 5
+        },
+        "nlu_layer_measured_score_out_of_65": 65,
+        "intent_accuracy_pct": 100,
+        "total_certified_score_100": null,
+        "live_llm_executed": false,
+        "certification_status": "PENDING_GGUF_GENERATION_EVAL"
+      }
+    }
+  ]
+}

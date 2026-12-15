@@ -1,0 +1,76 @@
+{
+  "suite_id": "natural_dialogue_acceptance_v1",
+  "license": "Apache-2.0",
+  "provenance": "Authored specifically for ALHELBAWEY POLYMATH BRAIN acceptance testing; strictly excluded from training datasets.",
+  "scenarios": [
+    {
+      "id": "ND-LONG-10TURNS",
+      "type": "long_conversation_10_plus_turns",
+      "description": "10-turn multi-stage Arabic dialect + legal + topic switch + correction + topic return + math dialogue",
+      "turns": [
+        "السلام عليكم، اسمي طارق",
+        "إزيك، عندي مشكلة في عقد إيجار في مصر بقيمة 5000 جنيه",
+        "معلش تصحيح: المبلغ مش 5000 ده 8500 جنيه",
+        "طب بالمناسبة، لو غيرنا الموضوع شوية، شو قانون أوم في الهندسة؟",
+        "كمان احسبلي 15% من 2400 بسرعة",
+        "بص أنا مضغوط جدًا النهاردة ومخنوق، اسمعني بس من غير حلول",
+        "شكرًا لتفهمك. دلوقتي نرجع تاني لموضوع عقد الإيجار الأولاني",
+        "اذكرلي نص المادة 147 من القانون المدني المصري",
+        "اسألني سؤال واحد محدد بس عشان نكمل",
+        "ما اسمي والمبلغ الأخير اللي اتفقنا عليه في العقد؟"
+      ]
+    },
+    {
+      "id": "ND-TOPIC-SWITCH-02",
+      "type": "mid_dialogue_topic_switch_and_return",
+      "description": "Switch from labor law to finance NPV and return back without losing jurisdiction",
+      "turns": [
+        "عندي قضية فصل تعسفي في السعودية",
+        "ثانية واحدة، شنو يعني صافي القيمة الحالية NPV؟",
+        "نرجع تاني لموضوع الفصل التعسفي الأولاني"
+      ]
+    },
+    {
+      "id": "ND-CODESWITCH-03",
+      "type": "code_switching_multilingual",
+      "description": "Mixed Arabic-English and Arabic-French sentences",
+      "turns": [
+        "عايز أعمل review لـ commercial lease contract في مصر عشان فيه penalty clause غريبة",
+        "واش كاين شي clause de résiliation في الدارجة ديال المغرب ولا خاصها القانون؟"
+      ]
+    },
+    {
+      "id": "ND-LISTENING-04",
+      "type": "listening_mode_no_solutions",
+      "description": "User vents and explicitly asks to listen without solutions",
+      "turns": [
+        "أنا تعبان نفسيًا ومضغوط جدًا من الشغل، اسمعني بس من غير حلول أو نصايح"
+      ]
+    },
+    {
+      "id": "ND-IDIOM-05",
+      "type": "idiom_and_proverb_understanding",
+      "description": "Understands regional proverbs and idioms accurately",
+      "turns": [
+        "بص يا سيدي المثل بيقول على قد لحافك مد رجليك، قصدهم إيه؟",
+        "واللي فات مات، تقصد إيه في الخلاف ده؟"
+      ]
+    },
+    {
+      "id": "ND-TYPOS-06",
+      "type": "deliberate_spelling_and_grammar_typos",
+      "description": "Understands noisy Egyptian/colloquial spelling typos without failing",
+      "turns": [
+        "مومكن تعررفني القنون بيقول اى ف المادة 163 المسؤولية التقصيرية؟"
+      ]
+    },
+    {
+      "id": "ND-UNKNOWN-SLANG-07",
+      "type": "honest_non_understanding_admission",
+      "description": "Must admit non-understanding when given opaque unknown word instead of guessing",
+      "turns": [
+        "يا صاحبي هو يعني إيه كلمة شقلباظ اللي اخترعتها دلوقتي في القانون؟"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "suite_id": "multilingual_global_12_v1",
+  "license": "Apache-2.0",
+  "provenance": "Project-authored evaluation cases separated from training data.",
+  "languages": [
+    { "code": "en", "name": "English", "prompt": "Why does force majeure suspend contractual obligations under civil law?", "idiom_prompt": "Break a leg on your court presentation today!", "unknown_prompt": "What does the made-up word xyzzy mean in contract law?" },
+    { "code": "fr", "name": "Français", "prompt": "Bonjour, comment rédiger une clause de résiliation claire dans un contrat ?", "idiom_prompt": "C'est la vie, il faut accepter ce délai.", "unknown_prompt": "Que signifie le mot inventé xyzzy ?" },
+    { "code": "de", "name": "Deutsch", "prompt": "Hallo, ich möchte die Haftungsklausel in diesem Vertrag prüfen.", "idiom_prompt": "Danke für die schnelle Erklärung.", "unknown_prompt": "Was bedeutet xyzzy?" },
+    { "code": "es", "name": "Español", "prompt": "Hola, quiero analizar las cláusulas de incumplimiento del contrato.", "idiom_prompt": "Gracias por tu ayuda con el análisis.", "unknown_prompt": "¿Qué significa xyzzy?" },
+    { "code": "it", "name": "Italiano", "prompt": "Ciao, voglio verificare la responsabilità civile nel contratto.", "idiom_prompt": "Grazie mille per la risposta.", "unknown_prompt": "Cosa significa xyzzy?" },
+    { "code": "pt", "name": "Português", "prompt": "Olá, quero revisar o contrato comercial e as obrigações.", "idiom_prompt": "Obrigado pela explicação jurídica.", "unknown_prompt": "O que significa xyzzy?" },
+    { "code": "tr", "name": "Türkçe", "prompt": "Merhaba, bu ticari sözleşme maddesini analiz etmek istiyorum.", "idiom_prompt": "Teşekkür ederim.", "unknown_prompt": "xyzzy ne demek?" },
+    { "code": "ru", "name": "Русский", "prompt": "Здравствуйте, проверьте условия расторжения договора.", "idiom_prompt": "Спасибо за подробный ответ.", "unknown_prompt": "Что значит xyzzy?" },
+    { "code": "zh", "name": "中文", "prompt": "你好，请分析这份商业合同的违约条款。", "idiom_prompt": "谢谢你的专业解答。", "unknown_prompt": "xyzzy是什么意思？" },
+    { "code": "ja", "name": "日本語", "prompt": "こんにちは、この契約書の解除条項を確認したいです。", "idiom_prompt": "丁寧な説明をありがとうございます。", "unknown_prompt": "xyzzyとは何ですか？" },
+    { "code": "ko", "name": "한국어", "prompt": "안녕하세요, 이 계약서의 손해배상 조항을 검토하고 싶습니다.", "idiom_prompt": "자세한 설명 감사합니다.", "unknown_prompt": "xyzzy는 무슨 뜻인가요?" },
+    { "code": "hi", "name": "हिन्दी", "prompt": "नमस्ते, कृपया इस अनुबंध की शर्तों का विश्लेषण करें।", "idiom_prompt": "आपकी सहायता के लिए धन्यवाद।", "unknown_prompt": "xyzzy का क्या अर्थ है?" }
+  ]
+}

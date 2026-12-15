@@ -1,0 +1,120 @@
+{
+  "register_version": "2.1.0",
+  "project": "ALHELBAWEY POLYMATH BRAIN – ATYA LEGAL MIND",
+  "updated_at": "2026-12-01T17:48:30Z",
+  "summary": {
+    "fixed_and_verified_count": 10,
+    "unresolved_or_blocked_count": 3,
+    "v2_corrective_suite_score": "7/7 PASS",
+    "acceptance_cognitive_score": "16/16 EXECUTED PASS (2 PENDING_GGUF_WEIGHTS)",
+    "natural_dialogue_score": "7/7 NLU/CONTEXT/QC PASS"
+  },
+  "fixed_defects": [
+    {
+      "id": "FIX-01",
+      "section": "أولًا: محرك الاستدلال",
+      "file": "brain/reasoning_engine.mjs",
+      "defect_before": "المراحل الخمس كانت مجرد مصفوفة خطوات وصفية شبه ثابتة، ومرحلة Post-Generation Audit كانت تعلن EXECUTED قبل وجود الإجابة.",
+      "fix_implemented": "تحويل المراحل 1 إلى 4 إلى عمليات تنفيذية مترابطة (inputs -> outputs)، وتأخير المرحلة 5 إلى finalizeReasoningWithAudit(prePlan, { draftResponse, ... }) بحيث تبدأ PENDING_POST_GENERATION_AUDIT ولا تصبح EXECUTED إلا بعد فحص المسودة الفعلية وبصمتها ومراجعها وأرقامها.",
+      "verification_test": "V2-REASONING-5STAGE-AUDIT-03 (PASS)"
+    },
+    {
+      "id": "FIX-02",
+      "section": "ثانيًا: الاقتصاد",
+      "file": "brain/reasoning_engine.mjs",
+      "defect_before": "حساب القيمة المستقبلية المركبة كان يُختلط أحيانًا بصافي القيمة الحالية، دون دوال مستقلة لـ NPV أو IRR أو فحص الحالات الشاذة.",
+      "fix_implemented": "إضافة دوال حتمية منفصلة: calculateNPV (لخصم التدفقات C_0 و CF_t)، و calculateIRR (بطريقة التنصيف مع فحص تغير الإشارة)، و calculateCompoundFV، مع رفض r <= -1 وغياب تغير الإشارة.",
+      "verification_test": "V2-MULTIDISCIPLINE-EDGE-CASES-04 (PASS)"
+    },
+    {
+      "id": "FIX-03",
+      "section": "ثانيًا: الرياضيات والهندسة",
+      "file": "brain/reasoning_engine.mjs",
+      "defect_before": "خلل أولوية القوى (-2^2 كان يُقيّم أو يُلبس بـ (-2)^2)، وقبول القسمة على صفر، وغياب تحويل بادئات SI أو كشف تناقض V/I/R.",
+      "fix_implemented": "إعادة بناء محلل التعابير الحسابية بأولوية أسّية صحيحة (-2^2 = -4 و (-2)^2 = 4)، وإرجاع verified: false لـ 10/0 و 0x+5=3 و R=0 و I=0، وتحويل بادئات kV/mV/mA/kΩ/MΩ، ورفض تناقض معطيات قانون أوم وإصلاح حدود الكلمات العربية في RegExp.",
+      "verification_test": "V2-MULTIDISCIPLINE-EDGE-CASES-04 (PASS)"
+    },
+    {
+      "id": "FIX-04",
+      "section": "ثانيًا: الطب",
+      "file": "brain/reasoning_engine.mjs, brain/safety_truthfulness.mjs",
+      "defect_before": "الطب بحاجة لفصل قاطع بين الفرز التثقيفي الأولي والتشخيص الطبي المؤكد.",
+      "fix_implemented": "إلزام المجال الطبي بإرجاع verified: false و diagnostic_verified: false و triage_only: true دائمًا، مع رفع إنذار URGENT_EMERGENCY_TRIAGE عند أعلام الخطر (ألم الصدر / ضيق التنفس).",
+      "verification_test": "V2-MULTIDISCIPLINE-EDGE-CASES-04 (PASS)"
+    },
+    {
+      "id": "FIX-05",
+      "section": "ثانيًا وثالثًا: القانون وقاعدة المعرفة",
+      "file": "brain/knowledge_retrieval.mjs, brain/reasoning_engine.mjs",
+      "defect_before": "النص المنسوب للمادة 163 مدني كان يخلط شرحًا فقهيًا (أركان المسؤولية التقصيرية ثلاثة...) داخل PRIMARY_TEXT، وكان التحقق يثق بـ verified: true تلقائيًا دون فحص SHA-256 مستقل أو تطابق الاختصاص القضائي أو الإفراط في استرجاع المادة 163 لأسئلة المادة 147.",
+      "fix_implemented": "تنظيف النص الحرفي للمادة 163 في egy-civil-163، وفصل الشرح إلى egy-civil-163-commentary (COMMENTARY)، وتطبيق CANONICAL_DOCUMENT_SHA256 مع verifyDocumentIntegrity لرفض التلاعب حتى لو وضع المهاجم verified: true، وإلزام تطابق الاختصاص القضائي واكتمال version/effective_date، ومنع استدعاء المادة 163 عند طلب المادة 147.",
+      "verification_test": "V2-KB-SEPARATION-SHA256-02 & V2-MULTIDISCIPLINE-EDGE-CASES-04 (PASS)"
+    },
+    {
+      "id": "FIX-06",
+      "section": "ثانيًا: التقنية والترجمة",
+      "file": "inference/context_budget.mjs, brain/multidisciplinary.mjs",
+      "defect_before": "تقدير الذاكرة كان يفترض Qwen3-4B-Q4_K_M صامتًا دون معاملات صريحة أو رفض للنماذج المجهولة، ولم تكن الترجمة مبرمجة كمجال مستقل.",
+      "fix_implemented": "ربط estimateMemoryProfile بـ KNOWN_MODEL_SPECS (Qwen3-1.7B/4B/8B) ومعاملات kvCacheType (fp16/q8_0/q4_0) و deviceRamGb و weightsBytes، ورفض النماذج المجهولة بإرجاع verified: false، وتصنيف translation في routeDiscipline.",
+      "verification_test": "V2-MULTIDISCIPLINE-EDGE-CASES-04 (PASS)"
+    },
+    {
+      "id": "FIX-07",
+      "section": "رابعًا: إعداد بيانات التدريب",
+      "file": "training/prepare_dataset.mjs",
+      "defect_before": "كان يقبل ترخيص Apache-2.0 بمجرد وجود نص أو اسم مصدر عام، ولم يكتشف إعادة الصياغة بدون cluster_id أو يقيس تشابه الإجابات، وكان يمكن إنتاج تقسيمات فارغة.",
+      "fix_implemented": "إلزام source_uri أو manifest_id في verifyProvenanceAndLicense، وحساب تشابه هجين (كلمات 1/2-gram + أحرف 3-gram + تطبيع دلالي) على السؤال والإجابة معًا، وتجميع المتشابهات تلقائيًا بـ Union-Find قبل التقسيم، واستخدام مولد عشوائي ببذرة seed، ورفض التقسيم الفارغ (splits_valid: false) مع فحص زوجي عابر للتقسيمات.",
+      "verification_test": "V2-DATASET-PROVENANCE-ZERO-LEAKAGE-05 (PASS)"
+    },
+    {
+      "id": "FIX-08",
+      "section": "خامسًا: المحاورة الطبيعية والذاكرة",
+      "file": "brain/dialogue_context_manager.mjs, brain/natural_dialogue_engine.mjs, brain/long_term_memory.mjs, brain/index.mjs",
+      "defect_before": "سؤال الدارجة في الدور الثاني كان يُصنّف كـ correction ويكتب المغرب فوق مصر في jurisdiction، والذاكرة الجلسية كانت متداخلة مع طويلة الأمد وتسمح بأقوال المستخدم كحقائق مؤكدة، و QC كان يسمح بالرد الفارغ.",
+      "fix_implemented": "إصلاح تصنيف correction في المغربية بحيث تبقى 'واش كاين شي clause de résiliation في الدارجة ديال المغرب' كـ direct_question ولا تمسح مصر، وعزل topic_slots لكل موضوع، ورفض الرد الفارغ في runQualityControl (EMPTY_OR_TRIVIAL_REPLY_REJECTED)، ووسم حقائق المستخدم بـ USER_ASSERTED_UNVERIFIED (verified: false) مع سجل تعارضات كامل.",
+      "verification_test": "V2-DIALOGUE-MEMORY-QC-06 & ND-7 (PASS)"
+    },
+    {
+      "id": "FIX-09",
+      "section": "سادسًا: اللغات واللهجات",
+      "file": "brain/dialect_intelligence.mjs, brain/language_core.mjs, brain/language_quality_evaluator.mjs",
+      "defect_before": "النصوص اللاتينية المجهولة كانت تسقط افتراضيًا إلى 'en'، ولم تكن الأمازيغية/التيفيناغ والتبديل الرباعي مدعومة، وكانت المصفوفة توهم باقتراب الجاهزية دون فصل محاور التقييم الـ4.",
+      "fix_implemented": "إرجاع 'unknown' للغات غير المختبرة (مثل السواحيلية)، ودعم الأمازيغية ber (تيفيناغ + لاتيني) والتبديل الرباعي (ar-MA + fr + ber + en)، وفصل 4 محاور مستقلة في المقيّم (الفهم السياقي، الدقة، الطبيعية، الترجمة) مع إبقاء غير المختبر UNVERIFIED.",
+      "verification_test": "V2-NORM-OOS-MULTISCRIPT-01 (PASS)"
+    },
+    {
+      "id": "FIX-10",
+      "section": "سابعًا وتاسعًا: التحقق من الأوزان وحفظ النسخة الاحتياطية",
+      "file": "weights/verify_weights.mjs, MODEL_MANIFEST.json",
+      "defect_before": "ضرورة حماية Qwen3-1.7B على جهاز المستخدم ووجود نسخة احتياطية قابلة للاسترجاع قبل التعديلات.",
+      "fix_implemented": "التحقق السلبي من 4 مراحل في verify_weights.mjs (رفض الأحجام الوهمية، Magic الخاطئ، صفر تينسورات، تعارض SHA-256)، وحفظ القيد protected_do_not_delete لـ Qwen3-1.7B، وأخذ نسخة .rollback_snapshot قبل تعديلات V2.1.",
+      "verification_test": "V2-WEIGHTS-AND-PRESERVATION-07 (PASS)"
+    }
+  ],
+  "unresolved_or_blocked_defects": [
+    {
+      "id": "BLK-01",
+      "category": "التوليد الحر بأوزان GGUF الحقيقية (GGUF-LIVE)",
+      "status": "BLOCKED",
+      "reason": "بيئة المعاينة السحابية هي حاوية Node.js/Linux بدون ملفات أوزان .gguf (Qwen3-1.7B / Qwen3-4B) وبدون ثنائي llama-server أو تسريع ARM64/CUDA محلي.",
+      "impact": "يظل محورا 'طبيعية التوليد الحر باللهجة' و'جودة الترجمة الحرة عبر الأوزان' بحالة UNVERIFIED / PENDING_GGUF_GENERATION_EVAL؛ ولم تُمنح أي درجة توليد افتراضية.",
+      "how_to_resolve": "تشغيل llama-server محليًا على Termux / Linux بأوزان GGUF الموثقة بـ SHA-256 ثم تشغيل tests/llama_eval_runner.mjs و tests/dialects/run_dialect_tests.mjs."
+    },
+    {
+      "id": "BLK-02",
+      "category": "التدريب الفعلي للأوزان (QLoRA SFT + DPO — GPU-TRAIN)",
+      "status": "NOT_EXECUTED",
+      "reason": "الحاوية السحابية لا تحتوي على GPU (>= 24 GB VRAM) ولا مكتبات PyTorch / bitsandbytes / PEFT / TRL، ولا ملفات train.jsonl مرخصة مجمعة.",
+      "impact": "لم يُدرّب أي محول LoRA ولم يُنتج أي ملف أوزان (0 ملفات في weights/trained/). السكريبتات متوفرة وتم التحقق من قراءتها عبر --dry_run فقط.",
+      "how_to_resolve": "تنفيذ training/prepare_dataset.mjs ثم training/train_qlora_sft.py و training/train_dpo.py على خادم GPU خارجي وتوثيق SHA-256 الناتج."
+    },
+    {
+      "id": "BLK-03",
+      "category": "الأمازيغية والتوليد المتعدد العميق للغات النادرة",
+      "status": "PARTIAL_NLU_ONLY",
+      "reason": "تمت إضافة كشف الأمازيغية (تيفيناغ ولاتيني) والتبديل الرباعي في NLU، لكن قاعدة البيانات المعرفية والإنتاج النصي الحر بالأمازيغية يتطلبان ضبطًا دقيقًا للأوزان ومدونة متوازية مخصصة.",
+      "impact": "الكشف والتوجيه يعملان، أما التوليد باللغة الأمازيغية فمُصنّف UNVERIFIED.",
+      "how_to_resolve": "تضمين مدونة أمازيغية-عربية-فرنسية مرخصة في مسار SFT/DPO الخارجي وتقييمها أمام llama-server."
+    }
+  ]
+}

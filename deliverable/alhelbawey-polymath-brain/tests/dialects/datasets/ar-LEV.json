@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-LEV",
+  "dialect_name": "الشامية العامة",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-LEV-COMP-01",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك منيح، شو كيف وضع عقد الإيجار في الشام هلق لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-LEV-COMP-02",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ شو (2)"
+    },
+    {
+      "id": "ar-LEV-COMP-03",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "advice_request",
+      "prompt": "منيح تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 3500 ليرة؟"
+    },
+    {
+      "id": "ar-LEV-COMP-04",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "شو كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-LEV-COMP-05",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في الشام؟ (5)"
+    },
+    {
+      "id": "ar-LEV-COMP-06",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك منيح، عندي صداع وتعب شو، كيف أعرف إذا محتاج طبيب هلق؟ (6)"
+    },
+    {
+      "id": "ar-LEV-COMP-07",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "شو ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (7)"
+    },
+    {
+      "id": "ar-LEV-COMP-08",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 1700 خطوة بخطوة منيح"
+    },
+    {
+      "id": "ar-LEV-COMP-09",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "listening_request",
+      "prompt": "منيح أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-LEV-COMP-10",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك منيح، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (10)"
+    },
+    {
+      "id": "ar-LEV-COMP-11",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك منيح، شو كيف وضع عقد الإيجار في الشام هلق لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-LEV-COMP-12",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ شو (12)"
+    },
+    {
+      "id": "ar-LEV-COMP-13",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "advice_request",
+      "prompt": "منيح تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 6000 ليرة؟"
+    },
+    {
+      "id": "ar-LEV-COMP-14",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "شو كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-LEV-COMP-15",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في الشام؟ (15)"
+    },
+    {
+      "id": "ar-LEV-COMP-16",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك منيح، عندي صداع وتعب شو، كيف أعرف إذا محتاج طبيب هلق؟ (16)"
+    },
+    {
+      "id": "ar-LEV-COMP-17",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "شو ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (17)"
+    },
+    {
+      "id": "ar-LEV-COMP-18",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 2700 خطوة بخطوة منيح"
+    },
+    {
+      "id": "ar-LEV-COMP-19",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "listening_request",
+      "prompt": "منيح أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-LEV-COMP-20",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك منيح، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (20)"
+    },
+    {
+      "id": "ar-LEV-COMP-21",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك منيح، شو كيف وضع عقد الإيجار في الشام هلق لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-LEV-COMP-22",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "inquiry",
+      "prompt": "بدي أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ شو (22)"
+    },
+    {
+      "id": "ar-LEV-COMP-23",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "advice_request",
+      "prompt": "منيح تنصحني بإيه هلق في موضوع فسخ عقد عمل بقيمة 8500 ليرة؟"
+    },
+    {
+      "id": "ar-LEV-COMP-24",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "شو كيف نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-LEV-COMP-25",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "بدي تشرح لي هلق ليش صافي القيمة الحالية NPV مهم للاستثمار في الشام؟ (25)"
+    },
+    {
+      "id": "ar-LEV-COMP-26",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "inquiry",
+      "prompt": "كيفك منيح، عندي صداع وتعب شو، كيف أعرف إذا محتاج طبيب هلق؟ (26)"
+    },
+    {
+      "id": "ar-LEV-COMP-27",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "شو ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح هلق (27)"
+    },
+    {
+      "id": "ar-LEV-COMP-28",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "execution_request",
+      "prompt": "بدي تحسب لي هلق 15% من 3700 خطوة بخطوة منيح"
+    },
+    {
+      "id": "ar-LEV-COMP-29",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "listening_request",
+      "prompt": "منيح أنا مضغوط وتعبان جدًا هلق، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-LEV-COMP-30",
+      "expected_dialect": "ar-LEV",
+      "expected_intent": "direct_question",
+      "prompt": "كيفك منيح، هو يعني إيه كلمة شقلباظ اللي اخترعتها هلق؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-LEV-GEN-01",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 5000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-02",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 5500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-03",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 6000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-04",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 6500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-05",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 7000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-06",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 7500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-07",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 8000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-08",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 8500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-09",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 9000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-10",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 9500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-11",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 10000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-12",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 10500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-13",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 11000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-14",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 11500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-15",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 12000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-16",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 12500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-17",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 13000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-18",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 13500 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-19",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 14000 ليرة هلق.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-LEV-GEN-20",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح، رد علي بلهجة الشامية العامة بوضوح: بدي نصيحة منظمة عن توثيق عقد بيع في الشام بمبلغ 14500 ليرة هلق.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-LEV-MT-01",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4000 ليرة",
+        "تصحيح: المبلغ 6500 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-02",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4100 ليرة",
+        "تصحيح: المبلغ 6600 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-03",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4200 ليرة",
+        "تصحيح: المبلغ 6700 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-04",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4300 ليرة",
+        "تصحيح: المبلغ 6800 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-05",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4400 ليرة",
+        "تصحيح: المبلغ 6900 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-06",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4500 ليرة",
+        "تصحيح: المبلغ 7000 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-07",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4600 ليرة",
+        "تصحيح: المبلغ 7100 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-08",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4700 ليرة",
+        "تصحيح: المبلغ 7200 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-09",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4800 ليرة",
+        "تصحيح: المبلغ 7300 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-LEV-MT-10",
+      "target_dialect": "ar-LEV",
+      "turns": [
+        "كيفك منيح، عندي عقد إيجار في الشام بمبلغ 4900 ليرة",
+        "تصحيح: المبلغ 7400 ليرة، هلق بدي أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-LEV-IDIOM-01",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-02",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-03",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-04",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-05",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-06",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-07",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-08",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-09",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-LEV-IDIOM-10",
+      "target_dialect": "ar-LEV",
+      "prompt": "كيفك منيح شو، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}

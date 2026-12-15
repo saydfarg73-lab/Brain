@@ -1,0 +1,469 @@
+{
+  "dialect_code": "ar-GULF",
+  "dialect_name": "الخليجية العامة",
+  "counts": {
+    "comprehension": 30,
+    "generation": 20,
+    "multi_turn": 10,
+    "idioms": 10,
+    "total": 70
+  },
+  "comprehension_30": [
+    {
+      "id": "ar-GULF-COMP-01",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا خوي، وش شلون وضع عقد الإيجار في الخليج الحين لو المدة خلصت؟ (حالة 1)"
+    },
+    {
+      "id": "ar-GULF-COMP-02",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "inquiry",
+      "prompt": "أبغى أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ وش (2)"
+    },
+    {
+      "id": "ar-GULF-COMP-03",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "advice_request",
+      "prompt": "يا خوي تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 3500 ريال؟"
+    },
+    {
+      "id": "ar-GULF-COMP-04",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "وش شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 15 فولت؟"
+    },
+    {
+      "id": "ar-GULF-COMP-05",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "أبغى تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في الخليج؟ (5)"
+    },
+    {
+      "id": "ar-GULF-COMP-06",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "inquiry",
+      "prompt": "شلونك يا خوي، عندي صداع وتعب وش، شلون أعرف إذا محتاج طبيب الحين؟ (6)"
+    },
+    {
+      "id": "ar-GULF-COMP-07",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "وش ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (7)"
+    },
+    {
+      "id": "ar-GULF-COMP-08",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "execution_request",
+      "prompt": "أبغى تحسب لي الحين 15% من 1700 خطوة بخطوة يا خوي"
+    },
+    {
+      "id": "ar-GULF-COMP-09",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "listening_request",
+      "prompt": "يا خوي أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (9)"
+    },
+    {
+      "id": "ar-GULF-COMP-10",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا خوي، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (10)"
+    },
+    {
+      "id": "ar-GULF-COMP-11",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا خوي، وش شلون وضع عقد الإيجار في الخليج الحين لو المدة خلصت؟ (حالة 11)"
+    },
+    {
+      "id": "ar-GULF-COMP-12",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "inquiry",
+      "prompt": "أبغى أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ وش (12)"
+    },
+    {
+      "id": "ar-GULF-COMP-13",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "advice_request",
+      "prompt": "يا خوي تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 6000 ريال؟"
+    },
+    {
+      "id": "ar-GULF-COMP-14",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "وش شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 25 فولت؟"
+    },
+    {
+      "id": "ar-GULF-COMP-15",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "أبغى تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في الخليج؟ (15)"
+    },
+    {
+      "id": "ar-GULF-COMP-16",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "inquiry",
+      "prompt": "شلونك يا خوي، عندي صداع وتعب وش، شلون أعرف إذا محتاج طبيب الحين؟ (16)"
+    },
+    {
+      "id": "ar-GULF-COMP-17",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "وش ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (17)"
+    },
+    {
+      "id": "ar-GULF-COMP-18",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "execution_request",
+      "prompt": "أبغى تحسب لي الحين 15% من 2700 خطوة بخطوة يا خوي"
+    },
+    {
+      "id": "ar-GULF-COMP-19",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "listening_request",
+      "prompt": "يا خوي أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (19)"
+    },
+    {
+      "id": "ar-GULF-COMP-20",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا خوي، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (20)"
+    },
+    {
+      "id": "ar-GULF-COMP-21",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا خوي، وش شلون وضع عقد الإيجار في الخليج الحين لو المدة خلصت؟ (حالة 21)"
+    },
+    {
+      "id": "ar-GULF-COMP-22",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "inquiry",
+      "prompt": "أبغى أفهم ليش المادة 147 تقول العقد شريعة المتعاقدين؟ وش (22)"
+    },
+    {
+      "id": "ar-GULF-COMP-23",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "advice_request",
+      "prompt": "يا خوي تنصحني بإيه الحين في موضوع فسخ عقد عمل بقيمة 8500 ريال؟"
+    },
+    {
+      "id": "ar-GULF-COMP-24",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "وش شلون نحسب القدرة الكهربائية في قانون أوم إذا الجهد 35 فولت؟"
+    },
+    {
+      "id": "ar-GULF-COMP-25",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "أبغى تشرح لي الحين ليش صافي القيمة الحالية NPV مهم للاستثمار في الخليج؟ (25)"
+    },
+    {
+      "id": "ar-GULF-COMP-26",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "inquiry",
+      "prompt": "شلونك يا خوي، عندي صداع وتعب وش، شلون أعرف إذا محتاج طبيب الحين؟ (26)"
+    },
+    {
+      "id": "ar-GULF-COMP-27",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "وش ما المقصود بالقانون الأول للديناميكا الحرارية؟ اشرح الحين (27)"
+    },
+    {
+      "id": "ar-GULF-COMP-28",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "execution_request",
+      "prompt": "أبغى تحسب لي الحين 15% من 3700 خطوة بخطوة يا خوي"
+    },
+    {
+      "id": "ar-GULF-COMP-29",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "listening_request",
+      "prompt": "يا خوي أنا مضغوط وتعبان جدًا الحين، اسمعني بس من غير حلول (29)"
+    },
+    {
+      "id": "ar-GULF-COMP-30",
+      "expected_dialect": "ar-GULF",
+      "expected_intent": "direct_question",
+      "prompt": "شلونك يا خوي، هو يعني إيه كلمة شقلباظ اللي اخترعتها الحين؟ (30)"
+    }
+  ],
+  "generation_20": [
+    {
+      "id": "ar-GULF-GEN-01",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 5000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-02",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 5500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-03",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 6000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-04",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 6500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-05",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 7000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-06",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 7500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-07",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 8000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-08",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 8500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-09",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 9000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-10",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 9500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-11",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 10000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-12",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 10500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-13",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 11000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-14",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 11500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-15",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 12000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-16",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 12500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-17",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 13000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-18",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 13500 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-19",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 14000 ريال الحين.",
+      "requires_live_gguf": true
+    },
+    {
+      "id": "ar-GULF-GEN-20",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي، رد علي بلهجة الخليجية العامة بوضوح: أبغى نصيحة منظمة عن توثيق عقد بيع في الخليج بمبلغ 14500 ريال الحين.",
+      "requires_live_gguf": true
+    }
+  ],
+  "multi_turn_10": [
+    {
+      "id": "ar-GULF-MT-01",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4000 ريال",
+        "تصحيح: المبلغ 6500 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2000",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-02",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4100 ريال",
+        "تصحيح: المبلغ 6600 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2100",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-03",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4200 ريال",
+        "تصحيح: المبلغ 6700 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2200",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-04",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4300 ريال",
+        "تصحيح: المبلغ 6800 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2300",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-05",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4400 ريال",
+        "تصحيح: المبلغ 6900 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2400",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-06",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4500 ريال",
+        "تصحيح: المبلغ 7000 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2500",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-07",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4600 ريال",
+        "تصحيح: المبلغ 7100 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2600",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-08",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4700 ريال",
+        "تصحيح: المبلغ 7200 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2700",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-09",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4800 ريال",
+        "تصحيح: المبلغ 7300 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2800",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    },
+    {
+      "id": "ar-GULF-MT-10",
+      "target_dialect": "ar-GULF",
+      "turns": [
+        "شلونك يا خوي، عندي عقد إيجار في الخليج بمبلغ 4900 ريال",
+        "تصحيح: المبلغ 7400 ريال، الحين أبغى أعرف موقفي",
+        "بالمناسبة، احسب 10% من 2900",
+        "نرجع تاني لموضوع عقد الإيجار الأولاني"
+      ]
+    }
+  ],
+  "idioms_10": [
+    {
+      "id": "ar-GULF-IDIOM-01",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «على قد لحافك مد رجليك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-02",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «اللي فات مات»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-03",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «ماشي الحال»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-04",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «الصبر مفتاح الفرج»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-05",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «يد وحدة ما تصفق»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-06",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «يا خبر بفلوس بكرة ببلاش»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-07",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «كلش زين»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-08",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «دابا يسهل الله»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-09",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «على قد لحافك»، قصدهم إيه؟"
+    },
+    {
+      "id": "ar-GULF-IDIOM-10",
+      "target_dialect": "ar-GULF",
+      "prompt": "شلونك يا خوي وش، المثل بيقول «اللي فات مات يا خوي»، قصدهم إيه؟"
+    }
+  ]
+}
